@@ -29,7 +29,7 @@
       ],
       outcome: [
         '全国总决赛一等奖（乡村振兴 · 科创赋能）',
-        '作品被延伸为 12 集 AI 短剧与公众号推文，形成可持续叙事资产',
+        '作品登上全国总决赛颁奖典礼大屏，并被延伸为 36 集 AI 短剧与公众号推文',
         '校园 AI 分享会的核心案例：从 4 月第一个网页到 12 月国赛一等奖'
       ],
       metrics: [
@@ -40,8 +40,95 @@
       ],
       gallery: [
         { src: 'assets/img/work-chaoluo-03.jpg', alt: '《潮落见村》红树林潟湖场景' },
-        { src: 'assets/img/work-chaoluo-04.jpg', alt: '《潮落见村》场景总览' },
-        { src: 'assets/img/work-chaoluo-05.jpg', alt: '《潮落见村》院落俯视场景' }
+        { src: 'assets/img/work-chaoluo-04.jpg', alt: '《潮落见村》最新院落细节渲染' },
+        { src: 'assets/img/work-chaoluo-05.jpg', alt: '《潮落见村》俯视场景渲染' },
+        { src: 'assets/img/work-chaoluo-06.jpg', alt: '《潮落见村》全景渲染' },
+        { src: 'assets/img/work-chaoluo-stage.jpg', alt: '《潮落见村》登上全国总决赛颁奖典礼大屏' }
+      ]
+    },
+
+    qiongdao: {
+      tag: '视觉设计 · 2027 米兰设计周',
+      year: '2026.12',
+      title: '琼岛岁时',
+      subtitle: '把二十四节气，织进海南的四季。',
+      role: '第一作者（与骆诗涵、薛万颖合作）',
+      timeline: '2026.12',
+      result: '2027 米兰设计周 · 二十四节气文化创意设计与应用专题赛参赛作品（作品 ID 1073542，已提交）',
+      cover: 'assets/img/work-qiongdao-01.jpg',
+      coverAlt: '《琼岛岁时》二十四节气环形总览海报',
+      fit: 'contain',
+      bg: '#ece4d4',
+      background: '以海南木棉为轴、二十四节气为环：立春含苞、清明落红、大暑白絮、白露承露、冬至红蕾满枝。作品把黎锦菱形链、回纹、鸟纹与海岛物候结合，做成一套 24 张的织锦重彩视觉系统，并以环形总览把“一树四时”收束成一张完整海报。',
+      actions: [
+        { label: '文化转译', text: '从立春到大寒逐张对应物候，把二十四节气的花信变化写成 24 条可读的视觉叙事；节气标题、四字物候副题与底部题句全部逐张校对。' },
+        { label: '视觉系统', text: '深红黎锦宽边框 + 米白织布底 + 居中对称木棉树；树干与主枝织入黎锦几何纹，形成春夏秋冬五组主色与统一的版式骨架。' },
+        { label: '交付矩阵', text: '完成 24 张 2:3 织锦重彩节气图、1 张环形总览海报、1 张中心主视觉，以及 3 张 A3 水彩画报版（主视觉 / 物候历 / 旅行时刻表）。' },
+        { label: '团队与提交', text: '3 人团队第一作者，2026.12 完成参赛提交（作品 ID 1073542）；v8 织锦重彩版于 2026.12.25 完成全部 24 张与环形总览。' }
+      ],
+      outcome: [
+        '2027 米兰设计周 · 二十四节气专题赛参赛作品（已提交）',
+        '24 张织锦重彩节气图 + 1 张环形总览 + 3 张 A3 画报',
+        '第一作者（3 人团队），形成可延展的海南四季视觉资产'
+      ],
+      metrics: [
+        { value: '24', label: '节气 · 24 张' },
+        { value: '3', label: '张 A3 画报' },
+        { value: '1', label: '张环形总览' },
+        { value: 'No.1', label: '第一作者' }
+      ],
+      gallery: [
+        { src: 'assets/img/work-qiongdao-02.jpg', alt: '《琼岛岁时》二十四节气织锦重彩总览' },
+        { src: 'assets/img/work-qiongdao-03.jpg', alt: '《琼岛岁时》中心主视觉：吉贝花开·锦织时节' },
+        { src: 'assets/img/work-qiongdao-04.jpg', alt: '《琼岛岁时》立春' },
+        { src: 'assets/img/work-qiongdao-05.jpg', alt: '《琼岛岁时》清明' },
+        { src: 'assets/img/work-qiongdao-06.jpg', alt: '《琼岛岁时》大暑' },
+        { src: 'assets/img/work-qiongdao-07.jpg', alt: '《琼岛岁时》白露' },
+        { src: 'assets/img/work-qiongdao-08.jpg', alt: '《琼岛岁时》冬至' },
+        { src: 'assets/img/work-qiongdao-09.jpg', alt: '《琼岛岁时》A3 主视觉画报' },
+        { src: 'assets/img/work-qiongdao-10.jpg', alt: '《琼岛岁时》A3 海南物候历画报' },
+        { src: 'assets/img/work-qiongdao-11.jpg', alt: '《琼岛岁时》A3 旅行时刻表画报' },
+        { src: 'assets/img/work-qiongdao-12.jpg', alt: '《琼岛岁时》三张 A3 画报总览' }
+      ]
+    },
+
+    milan: {
+      tag: '视觉设计 · 2027 米兰设计周',
+      year: '2026.12',
+      title: '2027 米兰设计周 · 九赛道视觉设计',
+      subtitle: '九条赛道，九种把海南讲给世界听的方式。',
+      role: '团队协作（《琼岛岁时》为第一作者）',
+      timeline: '2026.12',
+      result: '2027 米兰设计周 · 在地文旅 / 传统文化创新设计大赛九赛道参赛视觉（团队共同完成，已提交）',
+      cover: 'assets/img/work-milan-01.jpg',
+      coverAlt: '海有千纹主视觉：数字黎锦与海洋叙事',
+      background: '围绕海南在地文化、非遗、乡村振兴与文旅 IP，团队并行完成九条赛道的视觉提案：海有千纹、更路簿、侨批渡海、青甜琼中、甄小寻、啵啵鲸、云岭双香、火山潮线、木语兔。',
+      actions: [
+        { label: '文化母题', text: '把黎锦、更路簿、侨批、火山陶、雨林与海岛物产转成可识别的视觉符号，让每条赛道都有一个清晰的海南母题。' },
+        { label: '九套主视觉', text: '从数字黎锦、星空罗盘、侨批档案，到县域农品、生态 IP、礼盒叙事与生活器物，形成九套不同气质的提案。' },
+        { label: '统一交付', text: '按赛事模板统一版式、主视觉与展示海报，完成九条赛道的提交物料与主视觉选页。' },
+        { label: '分工说明', text: '《琼岛岁时》为第一作者；其余八条赛道为团队共同完成、协作报送。' }
+      ],
+      outcome: [
+        '九条赛道主视觉与展示海报（团队共同完成）',
+        '《琼岛岁时》为第一作者，其余为协作作品',
+        '形成可继续延展的海南文化视觉母题库'
+      ],
+      metrics: [
+        { value: '9', label: '条赛道' },
+        { value: '9', label: '套主视觉' },
+        { value: '1', label: '件第一作者' },
+        { value: '2027', label: '米兰设计周' }
+      ],
+      gallery: [
+        { src: 'assets/img/work-milan-02.jpg', alt: '更路簿主视觉：星空罗盘与帆船' },
+        { src: 'assets/img/work-milan-03.jpg', alt: '侨批渡海主视觉：侨批档案的当代视觉转译' },
+        { src: 'assets/img/work-milan-04.jpg', alt: '青甜琼中主视觉：县域农品品牌视觉' },
+        { src: 'assets/img/work-milan-05.jpg', alt: '甄小寻主视觉：生态 IP 与雨林伙伴' },
+        { src: 'assets/img/work-milan-06.jpg', alt: '啵啵鲸主视觉：海洋 IP 与治愈陪伴' },
+        { src: 'assets/img/work-milan-07.jpg', alt: '云岭双香主视觉：山野风物礼盒叙事' },
+        { src: 'assets/img/work-milan-08.jpg', alt: '火山潮线主视觉：火山陶与生活美学' },
+        { src: 'assets/img/work-milan-09.jpg', alt: '木语兔主视觉：东方木作与童趣 IP' }
       ]
     },
 
@@ -88,7 +175,7 @@
       timeline: '2026.12',
       result: '参与形成《临高县现代服务业发展“十五五”规划》修改稿终稿（2026.12.16）与空间布局图配套成果',
       cover: 'assets/img/work-lingao-01.jpg',
-      coverAlt: '临高县现代服务业空间结构总图专业版',
+      coverAlt: '临高县现代服务业空间布局规划图专业版',
       fit: 'contain',
       bg: '#e6ded0',
       background: '临高县商务局牵头编制现代服务业“十五五”规划。规划起草组需要有人在会议现场记录、在文本里逐处核对，把口头意见落到纸面。',
@@ -109,7 +196,9 @@
         { value: '40+', label: '处修订标注' },
         { value: '1', label: '套空间图' }
       ],
-      gallery: []
+      gallery: [
+        { src: 'assets/img/work-lingao-02.jpg', alt: '临高县现代服务业空间结构总图专业版' }
+      ]
     },
 
     qingmei: {
@@ -121,7 +210,7 @@
       timeline: '2026',
       result: 'Blender 4.5 工程 + 26 张 1600×900 静帧 + 74 秒漫游视频 + three.js 实时漫游网页',
       cover: 'assets/img/work-qingmei-01.jpg',
-      coverAlt: '上海清美文化馆序厅彩绘天窗全景渲染',
+      coverAlt: '上海清美文化馆后区老爷车与数字屏全景渲染',
       background: '依据 73 页概念方案与 CAD 平面图，按墙位、柱网、门洞、弧形展墙的轴网定位，复原一座上海清美老字号非遗体验中心。展项、软装与纹样按概念方案效果图示意还原，非实测 1:1 扫描。',
       actions: [
         { label: '建模', text: 'Blender 4.5 工程包含 323 个对象、44 张程序化贴图，覆盖前室、序厅、后区、四自展区、古巷门楼、烟火老街、馆十区 7 个分区。' },
@@ -141,8 +230,10 @@
         { value: '16/16', label: 'PASS' }
       ],
       gallery: [
-        { src: 'assets/img/work-qingmei-02.jpg', alt: '上海清美文化馆烟火老街全景渲染' },
-        { src: 'assets/img/work-qingmei-03.jpg', alt: '上海清美文化馆后区弧形绿展墙渲染' }
+        { src: 'assets/img/work-qingmei-02.jpg', alt: '上海清美文化馆序厅彩绘天窗全景渲染' },
+        { src: 'assets/img/work-qingmei-03.jpg', alt: '上海清美文化馆烟火老街全景渲染' },
+        { src: 'assets/img/work-qingmei-04.jpg', alt: '上海清美文化馆四自展区全景渲染' },
+        { src: 'assets/img/work-qingmei-05.jpg', alt: '上海清美文化馆沈家南货店弧形立面渲染' }
       ]
     },
 
@@ -210,71 +301,78 @@
     },
 
     drama: {
-      tag: 'AI 短剧 · 12 集',
+      tag: 'AI 短剧 · 3 季 36 集',
       year: '2026.12',
-      title: '潮落见村 · AI 短剧第一季',
-      subtitle: '《给我九秒》：把一次退潮，拍成十二次选择。',
+      title: '潮落见村 · AI 短剧三季',
+      subtitle: '从《给我九秒》到《村还在》：把一次退潮，拍到第三年。',
       role: '剧本 · 分镜 · 成片制作',
       timeline: '2026.12',
-      result: '第一季《给我九秒》12 集竖屏短剧（1080×1920 / 30fps）+ 第二、三季剧本',
+      result: '三季 36 集竖屏短剧（1080×1920 / 30fps，单集 82—85 秒），全部完成成片与字幕',
       cover: 'assets/img/work-drama-01.jpg',
-      coverAlt: '《潮落见村》AI 短剧第一季封面',
+      coverAlt: '《潮落见村》AI 短剧第二季《第二年》封面',
       fit: 'contain',
       bg: '#07181b',
-      background: '把《潮落见村》的故事从交互作品延展成一部竖屏短剧：一个年轻人回到海南，在潮汐表、旧瓦片与一次次失败里，重新理解“把事做成”是什么意思。',
+      background: '把《潮落见村》的故事从交互作品延展成一部三季竖屏短剧：一个年轻人回到海南，在潮汐表、旧瓦片、版权、资金与一次次失败里，重新理解“把事做成”是什么意思。',
       actions: [
-        { label: '剧本', text: '完成第一季 12 集剧本与第二、三季文本；每集 82—85 秒，独立成篇又彼此勾连。' },
+        { label: '三季剧本', text: '完成第一季《给我九秒》、第二季《第二年》、第三季《村还在》共 36 集剧本，每集 82—85 秒，独立成篇又彼此勾连。' },
         { label: '分镜与制作', text: '统一角色卡、场景与镜头语言；使用 AI 影像生成后逐镜筛选、裁切与校对，替换含真实机构标识的素材，避免影射真实院校。' },
-        { label: '成片', text: '输出 12 集 1080×1920 / 30fps 成片与烧录字幕，建立每集封面、字幕与上传版文件。' },
+        { label: '成片', text: '输出 36 集 1080×1920 / 30fps 成片与烧录字幕，建立每集封面、字幕与上传版文件。' },
         { label: '叙事资产', text: '与 3D 作品、公众号推文共享同一世界观，形成“交互—影像—文字”的叙事矩阵。' }
       ],
       outcome: [
-        '第一季 12 集全部成片，单集约 85 秒',
-        '完成第二、三季剧本，世界观可持续延展',
+        '三季 36 集全部成片，单集约 85 秒',
+        '第一季《给我九秒》、第二季《第二年》、第三季《村还在》完整闭环',
         '与《潮落见村》3D 作品、推文形成叙事矩阵'
       ],
       metrics: [
-        { value: '12', label: '集成片' },
+        { value: '36', label: '集成片' },
+        { value: '3', label: '季' },
         { value: '85', label: '秒/集' },
-        { value: '1080×1920', label: '竖屏' },
-        { value: '3', label: '季文本' }
+        { value: '1080×1920', label: '竖屏' }
       ],
       gallery: [
-        { src: 'assets/img/work-drama-02.jpg', alt: '《潮落见村》AI 短剧 EP06 封面' }
+        { src: 'assets/img/work-drama-02.jpg', alt: '第一季第五集《散伙》封面' },
+        { src: 'assets/img/work-drama-03.jpg', alt: '第二季第七集《时差》封面' },
+        { src: 'assets/img/work-drama-04.jpg', alt: '第三季第九集《论文》封面' },
+        { src: 'assets/img/work-drama-05.jpg', alt: '第一季第一集《给我九秒》封面' }
       ]
     },
 
     talk: {
-      tag: '校园分享 · 独立设计',
-      year: '2026.12.13',
-      title: '《把想法做成东西》AI 分享会',
+      tag: '校园分享 · 路演',
+      year: '2026.12.13 — 12.14',
+      title: '《把想法做成东西》AI 分享会 & 路演',
       subtitle: '一个旅游管理学生的 AI 使用进化史。',
       role: '策划 · 主讲 · 21 页分享稿',
-      timeline: '2026.12.13',
-      result: '校园 AI 分享会 + 讲解视频；《AI 交付训练营》4 周 6 讲方案',
+      timeline: '2026.12.13 — 12.14',
+      result: '校园 AI 分享会 + AI+百行百业路演；21 页分享稿、讲解视频与《AI 交付训练营》4 周 6 讲方案',
       cover: 'assets/img/work-talk-01.jpg',
       coverAlt: '《把想法做成东西》AI 分享会讲座海报',
       fit: 'contain',
       bg: '#07181b',
-      background: '一个非技术背景的旅游管理学生，如何在一年内做出 53 个页面的平台和国赛一等奖？分享会以“04 → 07 → 12”三个时间点为线索，讲一套能被复用的 AI 交付方法。',
+      background: '一个非技术背景的旅游管理学生，如何在一年内做出 53 个页面的平台和国赛一等奖？分享会以“04 → 07 → 12”三个时间点为线索，讲一套能被复用的 AI 交付方法；12.14 又把这套方法带进 AI+百行百业路演。',
       actions: [
         { label: '内容结构', text: '用 4 月第一个网页《海南文旅投资家》、7 月 53 个页面《智研琼州》、12 月国赛一等奖《潮落见村》串起真实经历。' },
         { label: '方法提炼', text: '把经验压成三件可带走的东西：规范先行、四行 brief、AI 出初稿我验收。' },
-        { label: '教学延展', text: '设计《AI 交付训练营》4 周 6 讲方案，把一次性分享扩展成可持续的课程。' },
-        { label: '输出', text: '21 页分享稿 + 讲解视频 + 讲座海报，线上与线下均可复用。' }
+        { label: '校园分享 + 路演', text: '12.13 校园分享会独立设计并主讲；12.14 参加 AI+百行百业路演，用同一套叙事面对更广泛的听众。' },
+        { label: '教学延展', text: '设计《AI 交付训练营》4 周 6 讲方案，把一次性分享扩展成可持续的课程；输出 21 页分享稿、讲解视频与讲座海报。' }
       ],
       outcome: [
-        '完成 21 页分享稿与讲解视频',
-        '把个人经历提炼为 3 个可迁移的 AI 交付方法',
+        '完成 21 页分享稿、讲解视频与讲座海报',
+        '校园分享会 + AI+百行百业路演两场输出',
         '延伸出《AI 交付训练营》4 周 6 讲课程方案'
       ],
       metrics: [
         { value: '21', label: '页分享稿' },
-        { value: '3', label: '个方法' },
+        { value: '2', label: '场分享 / 路演' },
         { value: '4 周 6 讲', label: '训练营' },
-        { value: '1', label: '场分享' }
+        { value: '3', label: '个方法' }
       ],
-      gallery: []
+      gallery: [
+        { src: 'assets/img/work-talk-02.jpg', alt: '路演 PPT 中的国际经历页' },
+        { src: 'assets/img/work-talk-03.jpg', alt: '年度推进会现场发言页' },
+        { src: 'assets/img/work-talk-04.jpg', alt: '国际交流现场页' }
+      ]
     },
 
     maps: {
@@ -286,9 +384,9 @@
       timeline: '2026.11',
       result: '《规划图件制图思路拆解与作图能力清单》+ 东方市地理位置图等成图',
       cover: 'assets/img/work-maps-01.jpg',
-      coverAlt: '东方市地理位置图（QGIS 成图）',
+      coverAlt: '规划图件三联：临高空间布局图、万宁空间结构图与东方市地理位置图',
       fit: 'contain',
-      bg: '#e6ded0',
+      bg: '#0b2428',
       background: '以《东方市自然资源保护利用规划（2026—2030）》评审稿与《海南省林业保护利用“十五五”规划》二次征求意见稿为样本，拆解规划图件从“有什么”到“怎么摆”的规范与手法。',
       actions: [
         { label: '图件类型', text: '区分调查型、管控型、示意型、统计型四类图件，对应“我有什么 / 哪里能干什么 / 空间关系 / 趋势往哪走”。' },
@@ -307,7 +405,10 @@
         { value: '6', label: '个手法' },
         { value: '1', label: '套清单' }
       ],
-      gallery: []
+      gallery: [
+        { src: 'assets/img/work-maps-02.jpg', alt: '东方市地理位置图（影像底图）' },
+        { src: 'assets/img/work-maps-03.jpg', alt: '东方市在海南省的位置图' }
+      ]
     },
 
     wechat: {
@@ -338,11 +439,41 @@
         { value: '22', label: '张表格' },
         { value: '8', label: '张推文配图' }
       ],
-      gallery: []
+      gallery: [
+        { src: 'assets/img/work-wechat-02.jpg', alt: '《2027 高级知识产权师 14 章全景梳理》长文版面截图' }
+      ]
     }
   };
 
-  const WORK_ORDER = ['chaoluo', 'zhiyan', 'lingao', 'qingmei', 'hongyun', 'wanning', 'drama', 'talk', 'maps', 'wechat'];
+  const WORK_ORDER = ['chaoluo', 'qiongdao', 'milan', 'zhiyan', 'lingao', 'qingmei', 'hongyun', 'wanning', 'drama', 'talk', 'maps', 'wechat'];
+
+  const LIGHTBOX = {
+    qiongdao: [
+      { src: 'assets/img/work-qiongdao-01.jpg', title: '环形总览 · 二十四节气', caption: '01 / 环形总览海报：二十四节气 × 黎锦重彩，一树四时，一岁一织。' },
+      { src: 'assets/img/work-qiongdao-02.jpg', title: '24 节气总览', caption: '02 / 24 节气总览：6 × 4 织锦重彩节气图。' },
+      { src: 'assets/img/work-qiongdao-03.jpg', title: '中心主视觉', caption: '03 / 中心主视觉：吉贝花开 · 锦织时节。' },
+      { src: 'assets/img/work-qiongdao-04.jpg', title: '立春', caption: '04 / 立春 · 含苞初花。' },
+      { src: 'assets/img/work-qiongdao-05.jpg', title: '清明', caption: '05 / 清明 · 落红新绿。' },
+      { src: 'assets/img/work-qiongdao-06.jpg', title: '大暑', caption: '06 / 大暑 · 白絮初飞。' },
+      { src: 'assets/img/work-qiongdao-07.jpg', title: '白露', caption: '07 / 白露 · 承露凝珠。' },
+      { src: 'assets/img/work-qiongdao-08.jpg', title: '冬至', caption: '08 / 冬至 · 红蕾满枝。' },
+      { src: 'assets/img/work-qiongdao-09.jpg', title: 'A3 主视觉画报', caption: '09 / 水彩画报版：A3 主视觉。' },
+      { src: 'assets/img/work-qiongdao-10.jpg', title: 'A3 海南物候历', caption: '10 / 水彩画报版：海南物候历。' },
+      { src: 'assets/img/work-qiongdao-11.jpg', title: 'A3 旅行时刻表', caption: '11 / 水彩画报版：沿着节气去旅行。' },
+      { src: 'assets/img/work-qiongdao-12.jpg', title: '三张 A3 总览', caption: '12 / 三张 A3 画报总览。' }
+    ],
+    milan: [
+      { src: 'assets/img/work-milan-01.jpg', title: '海有千纹', caption: '01 / 海有千纹：数字黎锦 · 海洋叙事。' },
+      { src: 'assets/img/work-milan-02.jpg', title: '更路簿', caption: '02 / 更路簿：航海记忆 · 星空罗盘。' },
+      { src: 'assets/img/work-milan-03.jpg', title: '侨批渡海', caption: '03 / 侨批渡海：侨批档案 · 当代转译。' },
+      { src: 'assets/img/work-milan-04.jpg', title: '青甜琼中', caption: '04 / 青甜琼中：县域农品 · 品牌视觉。' },
+      { src: 'assets/img/work-milan-05.jpg', title: '甄小寻', caption: '05 / 甄小寻：生态 IP · 雨林伙伴。' },
+      { src: 'assets/img/work-milan-06.jpg', title: '啵啵鲸', caption: '06 / 啵啵鲸：海洋 IP · 治愈陪伴。' },
+      { src: 'assets/img/work-milan-07.jpg', title: '云岭双香', caption: '07 / 云岭双香：山野风物 · 礼盒叙事。' },
+      { src: 'assets/img/work-milan-08.jpg', title: '火山潮线', caption: '08 / 火山潮线：火山陶 · 生活美学。' },
+      { src: 'assets/img/work-milan-09.jpg', title: '木语兔', caption: '09 / 木语兔：东方木作 · 童趣 IP。' }
+    ]
+  };
 
   /* =========================================================
      Header, scroll progress, active nav, back-to-top
@@ -351,7 +482,7 @@
   const progress = $('#scrollProgress');
   const backToTop = $('#backToTop');
   const navLinks = $$('.main-nav a[data-nav]');
-  const navSections = ['about', 'works', 'journey', 'honors', 'toolkit', 'contact']
+  const navSections = ['about', 'works', 'visuals', 'journey', 'honors', 'toolkit', 'contact']
     .map(id => doc.getElementById(id))
     .filter(Boolean);
 
@@ -777,11 +908,123 @@
   modalNext.addEventListener('click', () => stepWork(1));
 
   /* =========================================================
-     Keyboard handling: menu + modal focus traps
+     Visual lightbox
+     ========================================================= */
+  const lightbox = $('#lightbox');
+  const lightboxClose = $('#lightboxClose');
+  const lightboxPrev = $('#lightboxPrev');
+  const lightboxNext = $('#lightboxNext');
+  const lightboxImg = $('#lightboxImg');
+  const lightboxCaption = $('#lightboxCaption');
+  const lightboxCount = $('#lightboxCount');
+  let lightboxGroup = null;
+  let lightboxIndex = 0;
+  let lightboxLastFocused = null;
+
+  function renderLightbox() {
+    const items = LIGHTBOX[lightboxGroup] || [];
+    if (!items.length) return;
+    const item = items[lightboxIndex];
+    lightboxImg.src = item.src;
+    lightboxImg.alt = item.title;
+    lightboxCaption.textContent = item.caption;
+    lightboxCount.textContent = String(lightboxIndex + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0');
+  }
+
+  function openLightbox(group, index, trigger) {
+    const items = LIGHTBOX[group];
+    if (!items || !items.length) return;
+    lightboxGroup = group;
+    lightboxIndex = ((index % items.length) + items.length) % items.length;
+    lightboxLastFocused = trigger || doc.activeElement;
+    renderLightbox();
+    lightbox.classList.add('is-open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    doc.body.classList.add('lightbox-open');
+    if ('inert' in header) {
+      header.inert = true;
+      mainEl.inert = true;
+      footerEl.inert = true;
+    }
+    window.setTimeout(() => lightboxClose.focus(), 60);
+  }
+
+  function closeLightbox() {
+    if (!lightbox.classList.contains('is-open')) return;
+    lightbox.classList.remove('is-open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    doc.body.classList.remove('lightbox-open');
+    if ('inert' in header) {
+      header.inert = false;
+      mainEl.inert = false;
+      footerEl.inert = false;
+    }
+    lightboxGroup = null;
+    if (lightboxLastFocused && typeof lightboxLastFocused.focus === 'function') {
+      lightboxLastFocused.focus({ preventScroll: true });
+    }
+  }
+
+  function stepLightbox(direction) {
+    const items = LIGHTBOX[lightboxGroup] || [];
+    if (!items.length) return;
+    lightboxIndex = (lightboxIndex + direction + items.length) % items.length;
+    renderLightbox();
+  }
+
+  doc.addEventListener('click', event => {
+    const tile = event.target.closest('[data-lightbox-group]');
+    if (!tile) return;
+    event.preventDefault();
+    const index = parseInt(tile.dataset.lightboxIndex || '0', 10);
+    openLightbox(tile.dataset.lightboxGroup, Number.isNaN(index) ? 0 : index, tile);
+  });
+
+  lightboxClose.addEventListener('click', closeLightbox);
+  $$('[data-lightbox-close]', lightbox).forEach(node => node.addEventListener('click', closeLightbox));
+  lightboxPrev.addEventListener('click', () => stepLightbox(-1));
+  lightboxNext.addEventListener('click', () => stepLightbox(1));
+
+  /* =========================================================
+     Keyboard handling: menu + modal + lightbox focus traps
      ========================================================= */
   doc.addEventListener('keydown', event => {
     const menuOpen = !mobileMenu.hidden;
     const modalOpen = modal.classList.contains('is-open');
+    const lightboxOpen = lightbox.classList.contains('is-open');
+
+    if (lightboxOpen) {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        closeLightbox();
+        return;
+      }
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        stepLightbox(-1);
+        return;
+      }
+      if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        stepLightbox(1);
+        return;
+      }
+      if (event.key === 'Tab') {
+        const nodes = $$('button, [href], [tabindex]:not([tabindex="-1"])', lightbox)
+          .filter(node => !node.disabled && node.offsetParent !== null);
+        if (!nodes.length) return;
+        const first = nodes[0];
+        const last = nodes[nodes.length - 1];
+        if (event.shiftKey && doc.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && doc.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+      return;
+    }
 
     if (event.key === 'Escape') {
       if (modalOpen) {
