@@ -47,91 +47,6 @@
       ]
     },
 
-    qiongdao: {
-      tag: '视觉设计 · 2027 米兰设计周',
-      year: '2026.12',
-      title: '琼岛岁时',
-      subtitle: '把二十四节气，织进海南的四季。',
-      role: '第一作者（与骆诗涵、薛万颖合作）',
-      timeline: '2026.12',
-      result: '2027 米兰设计周 · 二十四节气文化创意设计与应用专题赛参赛作品（作品 ID 1073542，已提交）',
-      cover: 'assets/img/work-qiongdao-01.jpg',
-      coverAlt: '《琼岛岁时》二十四节气环形总览海报',
-      fit: 'contain',
-      bg: '#ece4d4',
-      background: '以海南木棉为轴、二十四节气为环：立春含苞、清明落红、大暑白絮、白露承露、冬至红蕾满枝。作品把黎锦菱形链、回纹、鸟纹与海岛物候结合，做成一套 24 张的织锦重彩视觉系统，并以环形总览把“一树四时”收束成一张完整海报。',
-      actions: [
-        { label: '文化转译', text: '从立春到大寒逐张对应物候，把二十四节气的花信变化写成 24 条可读的视觉叙事；节气标题、四字物候副题与底部题句全部逐张校对。' },
-        { label: '视觉系统', text: '深红黎锦宽边框 + 米白织布底 + 居中对称木棉树；树干与主枝织入黎锦几何纹，形成春夏秋冬五组主色与统一的版式骨架。' },
-        { label: '交付矩阵', text: '完成 24 张 2:3 织锦重彩节气图、1 张环形总览海报、1 张中心主视觉，以及 3 张 A3 水彩画报版（主视觉 / 物候历 / 旅行时刻表）。' },
-        { label: '团队与提交', text: '3 人团队第一作者，2026.12 完成参赛提交（作品 ID 1073542）；v8 织锦重彩版于 2026.12.25 完成全部 24 张与环形总览。' }
-      ],
-      outcome: [
-        '2027 米兰设计周 · 二十四节气专题赛参赛作品（已提交）',
-        '24 张织锦重彩节气图 + 1 张环形总览 + 3 张 A3 画报',
-        '第一作者（3 人团队），形成可延展的海南四季视觉资产'
-      ],
-      metrics: [
-        { value: '24', label: '节气 · 24 张' },
-        { value: '3', label: '张 A3 画报' },
-        { value: '1', label: '张环形总览' },
-        { value: 'No.1', label: '第一作者' }
-      ],
-      gallery: [
-        { src: 'assets/img/work-qiongdao-02.jpg', alt: '《琼岛岁时》二十四节气织锦重彩总览' },
-        { src: 'assets/img/work-qiongdao-03.jpg', alt: '《琼岛岁时》中心主视觉：吉贝花开·锦织时节' },
-        { src: 'assets/img/work-qiongdao-04.jpg', alt: '《琼岛岁时》立春' },
-        { src: 'assets/img/work-qiongdao-05.jpg', alt: '《琼岛岁时》清明' },
-        { src: 'assets/img/work-qiongdao-06.jpg', alt: '《琼岛岁时》大暑' },
-        { src: 'assets/img/work-qiongdao-07.jpg', alt: '《琼岛岁时》白露' },
-        { src: 'assets/img/work-qiongdao-08.jpg', alt: '《琼岛岁时》冬至' },
-        { src: 'assets/img/work-qiongdao-09.jpg', alt: '《琼岛岁时》A3 主视觉画报' },
-        { src: 'assets/img/work-qiongdao-10.jpg', alt: '《琼岛岁时》A3 海南物候历画报' },
-        { src: 'assets/img/work-qiongdao-11.jpg', alt: '《琼岛岁时》A3 旅行时刻表画报' },
-        { src: 'assets/img/work-qiongdao-12.jpg', alt: '《琼岛岁时》三张 A3 画报总览' }
-      ]
-    },
-
-    milan: {
-      tag: '视觉设计 · 2027 米兰设计周',
-      year: '2026.12',
-      title: '2027 米兰设计周 · 九赛道视觉设计',
-      subtitle: '九条赛道，九种把海南讲给世界听的方式。',
-      role: '团队协作（《琼岛岁时》为第一作者）',
-      timeline: '2026.12',
-      result: '2027 米兰设计周 · 在地文旅 / 传统文化创新设计大赛九赛道参赛视觉（团队共同完成，已提交）',
-      cover: 'assets/img/work-milan-01.jpg',
-      coverAlt: '海有千纹主视觉：数字黎锦与海洋叙事',
-      background: '围绕海南在地文化、非遗、乡村振兴与文旅 IP，团队并行完成九条赛道的视觉提案：海有千纹、更路簿、侨批渡海、青甜琼中、甄小寻、啵啵鲸、云岭双香、火山潮线、木语兔。',
-      actions: [
-        { label: '文化母题', text: '把黎锦、更路簿、侨批、火山陶、雨林与海岛物产转成可识别的视觉符号，让每条赛道都有一个清晰的海南母题。' },
-        { label: '九套主视觉', text: '从数字黎锦、星空罗盘、侨批档案，到县域农品、生态 IP、礼盒叙事与生活器物，形成九套不同气质的提案。' },
-        { label: '统一交付', text: '按赛事模板统一版式、主视觉与展示海报，完成九条赛道的提交物料与主视觉选页。' },
-        { label: '分工说明', text: '《琼岛岁时》为第一作者；其余八条赛道为团队共同完成、协作报送。' }
-      ],
-      outcome: [
-        '九条赛道主视觉与展示海报（团队共同完成）',
-        '《琼岛岁时》为第一作者，其余为协作作品',
-        '形成可继续延展的海南文化视觉母题库'
-      ],
-      metrics: [
-        { value: '9', label: '条赛道' },
-        { value: '9', label: '套主视觉' },
-        { value: '1', label: '件第一作者' },
-        { value: '2027', label: '米兰设计周' }
-      ],
-      gallery: [
-        { src: 'assets/img/work-milan-02.jpg', alt: '更路簿主视觉：星空罗盘与帆船' },
-        { src: 'assets/img/work-milan-03.jpg', alt: '侨批渡海主视觉：侨批档案的当代视觉转译' },
-        { src: 'assets/img/work-milan-04.jpg', alt: '青甜琼中主视觉：县域农品品牌视觉' },
-        { src: 'assets/img/work-milan-05.jpg', alt: '甄小寻主视觉：生态 IP 与雨林伙伴' },
-        { src: 'assets/img/work-milan-06.jpg', alt: '啵啵鲸主视觉：海洋 IP 与治愈陪伴' },
-        { src: 'assets/img/work-milan-07.jpg', alt: '云岭双香主视觉：山野风物礼盒叙事' },
-        { src: 'assets/img/work-milan-08.jpg', alt: '火山潮线主视觉：火山陶与生活美学' },
-        { src: 'assets/img/work-milan-09.jpg', alt: '木语兔主视觉：东方木作与童趣 IP' }
-      ]
-    },
-
     zhiyan: {
       tag: 'AI 平台 · 复赛二等奖',
       year: '2026.03 — 2026.10',
@@ -174,10 +89,10 @@
       role: '规划起草组随行秘书 · 文本修订',
       timeline: '2026.12',
       result: '参与形成《临高县现代服务业发展“十五五”规划》修改稿终稿（2026.12.16）与空间布局图配套成果',
-      cover: 'assets/img/work-lingao-01.jpg',
-      coverAlt: '临高县现代服务业空间布局规划图专业版',
+      cover: 'assets/img/work-lingao-full.jpg',
+      coverAlt: '临高县现代服务业空间布局规划图：一核引领、双轴驱动、三区协同',
       fit: 'contain',
-      bg: '#e6ded0',
+      bg: '#e8ede8',
       background: '临高县商务局牵头编制现代服务业“十五五”规划。规划起草组需要有人在会议现场记录、在文本里逐处核对，把口头意见落到纸面。',
       actions: [
         { label: '随行与纪要', text: '随规划起草组赴临高参加规划工作会议，负责随行驾驶保障、会议记录与纪要整理。' },
@@ -188,7 +103,7 @@
       outcome: [
         '参与形成规划修改稿终稿（2026.12.16）',
         '完成 40+ 处修订标注，逐处可回溯',
-        '参与形成空间结构总图等配套图件'
+        '参与形成空间布局规划图、空间结构总图等配套图件'
       ],
       metrics: [
         { value: '5', label: '章' },
@@ -197,7 +112,9 @@
         { value: '1', label: '套空间图' }
       ],
       gallery: [
-        { src: 'assets/img/work-lingao-02.jpg', alt: '临高县现代服务业空间结构总图专业版' }
+        { src: 'assets/img/work-lingao-full.jpg', alt: '临高县现代服务业空间布局规划图（全图）' },
+        { src: 'assets/img/work-lingao-detail.jpg', alt: '临高县现代服务业空间布局规划图：南部片区、区位示意与图例' },
+        { src: 'assets/img/work-lingao-02.jpg', alt: '临高县现代服务业空间结构总图（分析档）' }
       ]
     },
 
@@ -297,6 +214,42 @@
       gallery: [
         { src: 'assets/img/work-wanning-02.jpg', alt: '万宁市滨海旅游主题线路示意图' },
         { src: 'assets/img/work-wanning-03.jpg', alt: '万宁市旅游区位与区域联动图' }
+      ]
+    },
+
+    aae: {
+      tag: '国际组织 · 官网发表',
+      year: '2026.10',
+      title: 'AAE 官网文章 · 非洲中小企业绿色转型',
+      subtitle: '从 16 份企业家分析里，写出一篇被国际组织官网发表的研究文章。',
+      role: '研究作者 · 全英文写作（署名 Wenlai Ye）',
+      timeline: '2026.10 — 2026.11',
+      result: 'AllAfripreneurs（AAE）官网 Strategy Week Reports 发表，署名 Wenlai Ye，2026.10.29',
+      cover: 'assets/img/work-aae-01.jpg',
+      coverAlt: 'AllAfripreneurs 官网文章《African SMEs’ Green Transition: Evidence Before Investment》',
+      fit: 'contain',
+      bg: '#f5f2e9',
+      background: '非洲企业家协会（AllAfripreneurs, AAE）战略周项目中，16 名学生作者对平台上的非洲企业家案例做 SWOT、绿色商业模式与创业者画像分析。任务是把分散的 16 份分析编码成可核对的数据，再写成一篇面向投资人与平台读者的全英文研究文章。',
+      actions: [
+        { label: '语料编码', text: '10 天内独立完成 16 篇语料编码，把各份分析提到的挑战与建议归类为可统计的类别，形成文章的数据底表。' },
+        { label: '数据与图表', text: '把 16 份分析的挑战与解决方案整理成对比条形图，突出「数据与数字鸿沟」被提及最多（12/16）、对应解决方案却最少（5/16）的错配。' },
+        { label: '全英文写作', text: '围绕“Evidence Before Investment”搭建文章结构：先给数据，再拆解背景、共识与分歧，最后落到企业家与平台可执行的下一步。' },
+        { label: '编辑与发表', text: '按 AAE 官网模板与编辑意见修改，逐项核对数字、来源与署名；文章于 2026.10.29 在官网 Strategy Week Reports 上线。' }
+      ],
+      outcome: [
+        'AllAfripreneurs 官网发表，署名 Wenlai Ye（2026.10.29）',
+        '16 篇语料编码 + 挑战 / 方案对比图，支撑核心论点',
+        '文章进入 AAE Strategy Week Reports 系列，可公开检索'
+      ],
+      metrics: [
+        { value: '16', label: '篇语料编码' },
+        { value: '1', label: '篇官网文章' },
+        { value: '1', label: '张对比图表' },
+        { value: '2026.10.29', label: '官网发表' }
+      ],
+      gallery: [
+        { src: 'assets/img/work-aae-02.jpg', alt: 'AAE 官网文章全文截图（第 1/5 页）' },
+        { src: 'assets/img/work-aae-03.jpg', alt: '文章中「挑战被提及次数 vs 解决方案被提议次数」对比图表' }
       ]
     },
 
@@ -445,35 +398,7 @@
     }
   };
 
-  const WORK_ORDER = ['chaoluo', 'qiongdao', 'milan', 'zhiyan', 'lingao', 'qingmei', 'hongyun', 'wanning', 'drama', 'talk', 'maps', 'wechat'];
-
-  const LIGHTBOX = {
-    qiongdao: [
-      { src: 'assets/img/work-qiongdao-01.jpg', title: '环形总览 · 二十四节气', caption: '01 / 环形总览海报：二十四节气 × 黎锦重彩，一树四时，一岁一织。' },
-      { src: 'assets/img/work-qiongdao-02.jpg', title: '24 节气总览', caption: '02 / 24 节气总览：6 × 4 织锦重彩节气图。' },
-      { src: 'assets/img/work-qiongdao-03.jpg', title: '中心主视觉', caption: '03 / 中心主视觉：吉贝花开 · 锦织时节。' },
-      { src: 'assets/img/work-qiongdao-04.jpg', title: '立春', caption: '04 / 立春 · 含苞初花。' },
-      { src: 'assets/img/work-qiongdao-05.jpg', title: '清明', caption: '05 / 清明 · 落红新绿。' },
-      { src: 'assets/img/work-qiongdao-06.jpg', title: '大暑', caption: '06 / 大暑 · 白絮初飞。' },
-      { src: 'assets/img/work-qiongdao-07.jpg', title: '白露', caption: '07 / 白露 · 承露凝珠。' },
-      { src: 'assets/img/work-qiongdao-08.jpg', title: '冬至', caption: '08 / 冬至 · 红蕾满枝。' },
-      { src: 'assets/img/work-qiongdao-09.jpg', title: 'A3 主视觉画报', caption: '09 / 水彩画报版：A3 主视觉。' },
-      { src: 'assets/img/work-qiongdao-10.jpg', title: 'A3 海南物候历', caption: '10 / 水彩画报版：海南物候历。' },
-      { src: 'assets/img/work-qiongdao-11.jpg', title: 'A3 旅行时刻表', caption: '11 / 水彩画报版：沿着节气去旅行。' },
-      { src: 'assets/img/work-qiongdao-12.jpg', title: '三张 A3 总览', caption: '12 / 三张 A3 画报总览。' }
-    ],
-    milan: [
-      { src: 'assets/img/work-milan-01.jpg', title: '海有千纹', caption: '01 / 海有千纹：数字黎锦 · 海洋叙事。' },
-      { src: 'assets/img/work-milan-02.jpg', title: '更路簿', caption: '02 / 更路簿：航海记忆 · 星空罗盘。' },
-      { src: 'assets/img/work-milan-03.jpg', title: '侨批渡海', caption: '03 / 侨批渡海：侨批档案 · 当代转译。' },
-      { src: 'assets/img/work-milan-04.jpg', title: '青甜琼中', caption: '04 / 青甜琼中：县域农品 · 品牌视觉。' },
-      { src: 'assets/img/work-milan-05.jpg', title: '甄小寻', caption: '05 / 甄小寻：生态 IP · 雨林伙伴。' },
-      { src: 'assets/img/work-milan-06.jpg', title: '啵啵鲸', caption: '06 / 啵啵鲸：海洋 IP · 治愈陪伴。' },
-      { src: 'assets/img/work-milan-07.jpg', title: '云岭双香', caption: '07 / 云岭双香：山野风物 · 礼盒叙事。' },
-      { src: 'assets/img/work-milan-08.jpg', title: '火山潮线', caption: '08 / 火山潮线：火山陶 · 生活美学。' },
-      { src: 'assets/img/work-milan-09.jpg', title: '木语兔', caption: '09 / 木语兔：东方木作 · 童趣 IP。' }
-    ]
-  };
+  const WORK_ORDER = ['chaoluo', 'zhiyan', 'lingao', 'qingmei', 'hongyun', 'wanning', 'aae', 'drama', 'talk', 'maps', 'wechat'];
 
   /* =========================================================
      Header, scroll progress, active nav, back-to-top
@@ -482,7 +407,7 @@
   const progress = $('#scrollProgress');
   const backToTop = $('#backToTop');
   const navLinks = $$('.main-nav a[data-nav]');
-  const navSections = ['about', 'works', 'visuals', 'journey', 'honors', 'toolkit', 'contact']
+  const navSections = ['about', 'works', 'journey', 'honors', 'toolkit', 'contact']
     .map(id => doc.getElementById(id))
     .filter(Boolean);
 
@@ -908,123 +833,11 @@
   modalNext.addEventListener('click', () => stepWork(1));
 
   /* =========================================================
-     Visual lightbox
-     ========================================================= */
-  const lightbox = $('#lightbox');
-  const lightboxClose = $('#lightboxClose');
-  const lightboxPrev = $('#lightboxPrev');
-  const lightboxNext = $('#lightboxNext');
-  const lightboxImg = $('#lightboxImg');
-  const lightboxCaption = $('#lightboxCaption');
-  const lightboxCount = $('#lightboxCount');
-  let lightboxGroup = null;
-  let lightboxIndex = 0;
-  let lightboxLastFocused = null;
-
-  function renderLightbox() {
-    const items = LIGHTBOX[lightboxGroup] || [];
-    if (!items.length) return;
-    const item = items[lightboxIndex];
-    lightboxImg.src = item.src;
-    lightboxImg.alt = item.title;
-    lightboxCaption.textContent = item.caption;
-    lightboxCount.textContent = String(lightboxIndex + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0');
-  }
-
-  function openLightbox(group, index, trigger) {
-    const items = LIGHTBOX[group];
-    if (!items || !items.length) return;
-    lightboxGroup = group;
-    lightboxIndex = ((index % items.length) + items.length) % items.length;
-    lightboxLastFocused = trigger || doc.activeElement;
-    renderLightbox();
-    lightbox.classList.add('is-open');
-    lightbox.setAttribute('aria-hidden', 'false');
-    doc.body.classList.add('lightbox-open');
-    if ('inert' in header) {
-      header.inert = true;
-      mainEl.inert = true;
-      footerEl.inert = true;
-    }
-    window.setTimeout(() => lightboxClose.focus(), 60);
-  }
-
-  function closeLightbox() {
-    if (!lightbox.classList.contains('is-open')) return;
-    lightbox.classList.remove('is-open');
-    lightbox.setAttribute('aria-hidden', 'true');
-    doc.body.classList.remove('lightbox-open');
-    if ('inert' in header) {
-      header.inert = false;
-      mainEl.inert = false;
-      footerEl.inert = false;
-    }
-    lightboxGroup = null;
-    if (lightboxLastFocused && typeof lightboxLastFocused.focus === 'function') {
-      lightboxLastFocused.focus({ preventScroll: true });
-    }
-  }
-
-  function stepLightbox(direction) {
-    const items = LIGHTBOX[lightboxGroup] || [];
-    if (!items.length) return;
-    lightboxIndex = (lightboxIndex + direction + items.length) % items.length;
-    renderLightbox();
-  }
-
-  doc.addEventListener('click', event => {
-    const tile = event.target.closest('[data-lightbox-group]');
-    if (!tile) return;
-    event.preventDefault();
-    const index = parseInt(tile.dataset.lightboxIndex || '0', 10);
-    openLightbox(tile.dataset.lightboxGroup, Number.isNaN(index) ? 0 : index, tile);
-  });
-
-  lightboxClose.addEventListener('click', closeLightbox);
-  $$('[data-lightbox-close]', lightbox).forEach(node => node.addEventListener('click', closeLightbox));
-  lightboxPrev.addEventListener('click', () => stepLightbox(-1));
-  lightboxNext.addEventListener('click', () => stepLightbox(1));
-
-  /* =========================================================
-     Keyboard handling: menu + modal + lightbox focus traps
+     Keyboard handling: menu + modal focus traps
      ========================================================= */
   doc.addEventListener('keydown', event => {
     const menuOpen = !mobileMenu.hidden;
     const modalOpen = modal.classList.contains('is-open');
-    const lightboxOpen = lightbox.classList.contains('is-open');
-
-    if (lightboxOpen) {
-      if (event.key === 'Escape') {
-        event.preventDefault();
-        closeLightbox();
-        return;
-      }
-      if (event.key === 'ArrowLeft') {
-        event.preventDefault();
-        stepLightbox(-1);
-        return;
-      }
-      if (event.key === 'ArrowRight') {
-        event.preventDefault();
-        stepLightbox(1);
-        return;
-      }
-      if (event.key === 'Tab') {
-        const nodes = $$('button, [href], [tabindex]:not([tabindex="-1"])', lightbox)
-          .filter(node => !node.disabled && node.offsetParent !== null);
-        if (!nodes.length) return;
-        const first = nodes[0];
-        const last = nodes[nodes.length - 1];
-        if (event.shiftKey && doc.activeElement === first) {
-          event.preventDefault();
-          last.focus();
-        } else if (!event.shiftKey && doc.activeElement === last) {
-          event.preventDefault();
-          first.focus();
-        }
-      }
-      return;
-    }
 
     if (event.key === 'Escape') {
       if (modalOpen) {
