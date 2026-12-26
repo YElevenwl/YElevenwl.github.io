@@ -81,43 +81,6 @@
       ]
     },
 
-    lingao: {
-      tag: '政务规划 · 随行秘书',
-      year: '2026.12',
-      title: '临高县现代服务\u2060业「十\u2060五\u2060五」规划',
-      subtitle: '把会议意见，逐处落到文本与图件里。',
-      role: '规划起草组随行秘书 · 文本修订',
-      timeline: '2026.12',
-      result: '参与形成《临高县现代服务业发展“十五五”规划》修改稿终稿（2026.12.16）与空间布局图配套成果',
-      cover: 'assets/img/work-lingao-full.jpg',
-      coverAlt: '临高县现代服务业空间布局规划图：一核引领、双轴驱动、三区协同',
-      fit: 'contain',
-      bg: '#e8ede8',
-      background: '临高县商务局牵头编制现代服务业“十五五”规划。规划起草组需要有人在会议现场记录、在文本里逐处核对，把口头意见落到纸面。',
-      actions: [
-        { label: '随行与纪要', text: '随规划起草组赴临高参加规划工作会议，负责随行驾驶保障、会议记录与纪要整理。' },
-        { label: '文本修订', text: '参与 5 章 10 大工程规划文本修改，逐处比对原文与修改稿，完成“改为 / 新增 / 待核 / 删除”修订标注 40+ 处。' },
-        { label: '指标与图件', text: '校核指标口径与重点项目表，参与空间布局图与配套图件的制图、校对。' },
-        { label: '交付', text: '把会议意见变成可追溯的修改记录，让下一轮讨论有据可查。' }
-      ],
-      outcome: [
-        '参与形成规划修改稿终稿（2026.12.16）',
-        '完成 40+ 处修订标注，逐处可回溯',
-        '参与形成空间布局规划图、空间结构总图等配套图件'
-      ],
-      metrics: [
-        { value: '5', label: '章' },
-        { value: '10', label: '大工程' },
-        { value: '40+', label: '处修订标注' },
-        { value: '1', label: '套空间图' }
-      ],
-      gallery: [
-        { src: 'assets/img/work-lingao-full.jpg', alt: '临高县现代服务业空间布局规划图（全图）' },
-        { src: 'assets/img/work-lingao-detail.jpg', alt: '临高县现代服务业空间布局规划图：南部片区、区位示意与图例' },
-        { src: 'assets/img/work-lingao-02.jpg', alt: '临高县现代服务业空间结构总图（分析档）' }
-      ]
-    },
-
     qingmei: {
       tag: '数字空间 · 独立交付',
       year: '2026',
@@ -335,30 +298,33 @@
       subtitle: '一张规划图，什么时候“看着像正式成果”？',
       role: '研究 · 制图 · 课堂分享',
       timeline: '2026.11',
-      result: '《规划图件制图思路拆解与作图能力清单》+ 东方市地理位置图等成图',
+      result: '《规划图件制图思路拆解与作图能力清单》+ 东方市地理位置图、临高县现代服务业空间布局规划图等成图',
       cover: 'assets/img/work-maps-01.jpg',
       coverAlt: '规划图件三联：临高空间布局图、万宁空间结构图与东方市地理位置图',
       fit: 'contain',
       bg: '#0b2428',
-      background: '以《东方市自然资源保护利用规划（2026—2030）》评审稿与《海南省林业保护利用“十五五”规划》二次征求意见稿为样本，拆解规划图件从“有什么”到“怎么摆”的规范与手法。',
+      background: '以《东方市自然资源保护利用规划（2026—2030）》评审稿与《海南省林业保护利用“十五五”规划》二次征求意见稿为样本，拆解规划图件从“有什么”到“怎么摆”的规范与手法，并把方法用到临高、万宁项目的空间图件里。',
       actions: [
         { label: '图件类型', text: '区分调查型、管控型、示意型、统计型四类图件，对应“我有什么 / 哪里能干什么 / 空间关系 / 趋势往哪走”。' },
         { label: '图面标准', text: '整理图名、图廓、数学基础、方里网、指北针、比例尺、图例、署名日期的标准配置。' },
         { label: '六个手法', text: '底图去饱和、色带跟着数据类型走、图例里放统计表、抽象结构用几何符号、把规划语言印在图上等。' },
-        { label: '实战', text: '用 QGIS 完成东方市地理位置图等成图，并把方法应用到临高、万宁项目的空间图件。' }
+        { label: '实战', text: '用 QGIS 完成东方市地理位置图等成图，并把方法应用到临高「十五五」规划空间布局图与万宁专题研究。' }
       ],
       outcome: [
         '形成一份可当作检查表使用的制图能力清单',
         '完成东方市地理位置图等 QGIS 成图',
-        '方法回流到临高「十五五」规划与万宁专题研究'
+        '方法回流到临高「十五五」规划空间布局图与万宁专题研究'
       ],
       metrics: [
         { value: '2', label: '份样本' },
         { value: '4', label: '类图件' },
         { value: '6', label: '个手法' },
-        { value: '1', label: '套清单' }
+        { value: '3', label: '套落地成图' }
       ],
       gallery: [
+        { src: 'assets/img/work-lingao-full.jpg', alt: '临高县现代服务业空间布局规划图（全图）' },
+        { src: 'assets/img/work-lingao-detail.jpg', alt: '临高县现代服务业空间布局规划图：南部片区、区位示意与图例' },
+        { src: 'assets/img/work-lingao-02.jpg', alt: '临高县现代服务业空间结构总图（分析档）' },
         { src: 'assets/img/work-maps-02.jpg', alt: '东方市地理位置图（影像底图）' },
         { src: 'assets/img/work-maps-03.jpg', alt: '东方市在海南省的位置图' }
       ]
@@ -372,33 +338,40 @@
       role: '选题 · 写作 · 排版',
       timeline: '2025 — 2026',
       result: '59 组公众号选题与推文制作；含 1.39 万字知识产权师备考长文与 3,400 字《潮落见村》推文',
-      cover: 'assets/img/work-wechat-01.svg',
-      coverAlt: '公众号 59 组选题内容档案封面',
+      cover: 'assets/img/work-wechat-01.jpg',
+      coverAlt: '公众号内容拼贴：AI 修图推文封面与信息卡、知识产权备考长文与 14 章知识地图',
+      fit: 'contain',
+      bg: '#0b2428',
       background: '围绕公众号「宏高视界」与个人号，持续做选题策划与推文制作。内容覆盖 AI 工具与工作流、升学路径、文旅观察与知识产权备考，既要有信息密度，也要让人读得下去。',
       actions: [
         { label: '选题矩阵', text: '累计 59 组选题，从 AI 简历、AI 短剧产能、Vibe Coding，到低成本留学、旅交会观察与知识产权备考。' },
-        { label: '长文工程', text: '《2027 高级知识产权师 14 章全景梳理》约 1.39 万字、18 个二级标题、22 张表格、6 张图，按“资料手册体”组织。' },
+        { label: '长文工程', text: '《2027 高级知识产权师 14 章全景梳理》约 1.39 万字、18 个二级标题、22 张表格、6 张图，按“资料手册体”组织，并配套 6 张知识地图信息卡。' },
         { label: '叙事推文', text: '《潮落见村》推文约 3,400 字，配 8 张统一裁切的图片与 3 张信息图，完成微信原生排版。' },
-        { label: '复用', text: '把一次采访或项目整理成可复用的写作模板与工具包，降低下一次的生产成本。' }
+        { label: '版式与信息卡', text: '为 AI 实操与知识产权备考推文设计统一的信息卡：固定标题层级、数据高亮与来源脚注，让长内容在手机上也能扫读。' }
       ],
       outcome: [
         '59 组选题与推文内容资产',
         '1.39 万字、22 张表格的知识产权备考长文',
-        '《潮落见村》3,400 字叙事推文与 8 张配图'
+        '《潮落见村》3,400 字叙事推文与 8 张配图',
+        'AI 修图、知识产权备考推文形成可复用的信息卡版式'
       ],
       metrics: [
         { value: '59', label: '组选题' },
         { value: '13,893', label: '字长文' },
         { value: '22', label: '张表格' },
-        { value: '8', label: '张推文配图' }
+        { value: '6', label: '张信息卡' }
       ],
       gallery: [
-        { src: 'assets/img/work-wechat-02.jpg', alt: '《2027 高级知识产权师 14 章全景梳理》长文版面截图' }
+        { src: 'assets/img/work-wechat-01.svg', alt: '公众号 59 组选题内容档案封面' },
+        { src: 'assets/img/work-wechat-03.jpg', alt: 'AI 修图推文封面：AI 能把老照片修清，但别把人修成「另一个人」' },
+        { src: 'assets/img/work-wechat-04.jpg', alt: 'AI 修图推文信息卡：修图这件事，已经悄悄 AI 化' },
+        { src: 'assets/img/work-wechat-02.jpg', alt: '《2027 高级知识产权师 14 章全景梳理》长文版面截图' },
+        { src: 'assets/img/work-wechat-05.jpg', alt: '知识产权备考信息卡：六条主线，把 14 章读成一张图' }
       ]
     }
   };
 
-  const WORK_ORDER = ['chaoluo', 'zhiyan', 'lingao', 'qingmei', 'hongyun', 'wanning', 'aae', 'drama', 'talk', 'maps', 'wechat'];
+  const WORK_ORDER = ['chaoluo', 'zhiyan', 'qingmei', 'hongyun', 'wanning', 'aae', 'drama', 'talk', 'maps', 'wechat'];
 
   /* =========================================================
      Header, scroll progress, active nav, back-to-top
@@ -406,6 +379,10 @@
   const header = $('#siteHeader');
   const progress = $('#scrollProgress');
   const backToTop = $('#backToTop');
+  const heroSection = $('#hero');
+  const heroCopy = $('.hero-copy');
+  const heroVisual = $('.hero-visual');
+  const sectionHeads = $$('.section-head[data-num]');
   const navLinks = $$('.main-nav a[data-nav]');
   const navSections = ['about', 'works', 'journey', 'honors', 'toolkit', 'contact']
     .map(id => doc.getElementById(id))
@@ -460,13 +437,18 @@
   function revealCheck() {
     if (!pendingReveals.size) return;
     const vh = window.innerHeight || doc.documentElement.clientHeight;
+    const batch = [];
     pendingReveals.forEach(el => {
       if (el.hidden) return;
       const rect = el.getBoundingClientRect();
-      if (rect.top < vh * 0.94 && rect.bottom > -40) {
-        el.classList.add('in');
-        pendingReveals.delete(el);
-      }
+      if (rect.top < vh * 0.92 && rect.bottom > -60) batch.push({ el, top: rect.top });
+    });
+    batch.sort((a, b) => a.top - b.top);
+    batch.forEach((item, index) => {
+      const el = item.el;
+      if (!reduceMotion) el.style.setProperty('--reveal-delay', Math.min(index, 6) * 70 + 'ms');
+      el.classList.add('in');
+      pendingReveals.delete(el);
     });
   }
 
@@ -481,6 +463,22 @@
     backToTop.classList.toggle('is-visible', y > 720);
     revealCheck();
     counterCheck();
+
+    if (!reduceMotion) {
+      const vh = window.innerHeight || doc.documentElement.clientHeight;
+      if (heroSection && heroCopy && heroVisual && window.innerWidth > 1020) {
+        const heroY = Math.min(y, heroSection.offsetHeight);
+        heroCopy.style.transform = 'translate3d(0,' + (heroY * 0.07).toFixed(1) + 'px,0)';
+        heroVisual.style.transform = 'translate3d(0,' + (heroY * 0.035).toFixed(1) + 'px,0)';
+      }
+      sectionHeads.forEach(head => {
+        const rect = head.getBoundingClientRect();
+        if (rect.bottom > -160 && rect.top < vh + 160) {
+          const shift = (rect.top + rect.height * 0.5 - vh * 0.5) * -0.06;
+          head.style.setProperty('--num-shift', shift.toFixed(1) + 'px');
+        }
+      });
+    }
 
     let current = '';
     const line = window.innerHeight * 0.38;
@@ -600,29 +598,87 @@
       if (span && typeof counts[key] === 'number') span.textContent = String(counts[key]);
     });
 
+    const vertical = root.classList.contains('filter-group--vertical');
+    let indicator = null;
+    if (!vertical) {
+      root.classList.add('has-indicator');
+      indicator = el('span', 'filter-indicator');
+      indicator.setAttribute('aria-hidden', 'true');
+      root.appendChild(indicator);
+    }
+
+    function moveIndicator(btn, instant) {
+      if (!indicator || !btn) return;
+      if (instant) indicator.style.transition = 'none';
+      indicator.style.width = btn.offsetWidth + 'px';
+      indicator.style.height = btn.offsetHeight + 'px';
+      indicator.style.transform = 'translate3d(' + btn.offsetLeft + 'px,' + btn.offsetTop + 'px,0)';
+      if (instant) {
+        void indicator.offsetWidth;
+        indicator.style.transition = '';
+      }
+    }
+
+    function syncIndicator(instant) {
+      const active = root.querySelector('.filter-btn.is-active');
+      if (active) moveIndicator(active, instant);
+    }
+
+    window.requestAnimationFrame(() => syncIndicator(true));
+    window.addEventListener('resize', () => syncIndicator(true));
+    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(() => syncIndicator(true));
+
     root.addEventListener('click', event => {
       const btn = event.target.closest('[data-filter]');
       if (!btn || !root.contains(btn)) return;
+      if (btn.classList.contains('is-active')) return;
       const filter = btn.dataset.filter;
+
+      const first = new Map();
+      items.forEach(item => {
+        if (!item.hidden) first.set(item, item.getBoundingClientRect());
+      });
 
       buttons.forEach(b => {
         const active = b === btn;
         b.classList.toggle('is-active', active);
         b.setAttribute('aria-pressed', String(active));
       });
+      moveIndicator(btn, false);
 
       let shown = 0;
       items.forEach(item => {
         const value = item.dataset[options.attr] || '';
         const match = filter === 'all' || value === filter;
         item.hidden = !match;
-        item.classList.remove('is-enter');
+        item.classList.remove('is-enter', 'flip-moving');
         if (match) {
           shown += 1;
           // Ensure an item filtered into view is visible even if reveal observer missed it.
           item.classList.add('in');
-          void item.offsetWidth;
+        }
+      });
+
+      // FLIP: remaining items glide to new slots; newly shown items rise in.
+      items.forEach(item => {
+        if (item.hidden) return;
+        const last = item.getBoundingClientRect();
+        const prev = first.get(item);
+        if (prev) {
+          const dx = prev.left - last.left;
+          const dy = prev.top - last.top;
+          if (Math.abs(dx) > 0.5 || Math.abs(dy) > 0.5) {
+            item.style.transition = 'none';
+            item.style.transform = 'translate3d(' + dx.toFixed(1) + 'px,' + dy.toFixed(1) + 'px,0)';
+            void item.offsetWidth;
+            item.style.transition = '';
+            item.style.transform = '';
+            item.classList.add('flip-moving');
+            window.setTimeout(() => item.classList.remove('flip-moving'), 680);
+          }
+        } else {
           item.classList.add('is-enter');
+          window.setTimeout(() => item.classList.remove('is-enter'), 680);
         }
       });
 
@@ -662,6 +718,7 @@
      ========================================================= */
   const modal = $('#workModal');
   const modalPanel = $('#modalPanel');
+  const modalBody = $('.modal-body', modal);
   const modalClose = $('#modalClose');
   const modalHero = $('#modalHero');
   const modalHeroImg = $('#modalHeroImg');
@@ -691,8 +748,22 @@
   }
 
   function setHero(work, src, alt) {
-    modalHeroImg.src = src;
+    modalHeroImg.classList.remove('is-loaded');
     modalHeroImg.alt = alt || work.title;
+    const reveal = () => modalHeroImg.classList.add('is-loaded');
+    modalHeroImg.onload = reveal;
+    modalHeroImg.onerror = reveal;
+    modalHeroImg.src = src;
+    if (modalHeroImg.complete && modalHeroImg.naturalWidth > 0) {
+      window.requestAnimationFrame(reveal);
+    }
+  }
+
+  function refreshModalContent() {
+    if (!modalBody) return;
+    modalBody.classList.remove('is-refresh');
+    void modalBody.offsetWidth;
+    modalBody.classList.add('is-refresh');
   }
 
   function renderWork(id) {
@@ -783,6 +854,7 @@
     renderWork(id);
     modalPanel.scrollTop = 0;
     modal.classList.add('is-open');
+    refreshModalContent();
     modal.setAttribute('aria-hidden', 'false');
     doc.body.classList.add('modal-open');
     if ('inert' in header) {
@@ -814,9 +886,27 @@
     const idx = WORK_ORDER.indexOf(currentWorkId);
     const next = (idx + direction + WORK_ORDER.length) % WORK_ORDER.length;
     renderWork(WORK_ORDER[next]);
+    refreshModalContent();
     modalPanel.scrollTop = 0;
     modalClose.focus();
   }
+
+  modalHeroImg.draggable = false;
+  let heroPointer = null;
+  modalHero.addEventListener('pointerdown', event => {
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    heroPointer = { id: event.pointerId, x: event.clientX, y: event.clientY };
+  });
+  modalHero.addEventListener('pointerup', event => {
+    if (!heroPointer || event.pointerId !== heroPointer.id) return;
+    const dx = event.clientX - heroPointer.x;
+    const dy = event.clientY - heroPointer.y;
+    heroPointer = null;
+    if (Math.abs(dx) > 56 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+      stepWork(dx < 0 ? 1 : -1);
+    }
+  });
+  modalHero.addEventListener('pointercancel', () => { heroPointer = null; });
 
   doc.addEventListener('click', event => {
     const trigger = event.target.closest('[data-work]');
@@ -972,19 +1062,288 @@
   window.setInterval(updateLocalTime, 30000);
 
   /* =========================================================
-     Hero portrait subtle parallax (desktop, no reduced motion)
+     Motion upgrade: smooth wheel, cursor, magnetic, tilt, ticker
      ========================================================= */
   const portraitWrap = $('#portraitWrap');
   const hero = $('#hero');
-  if (portraitWrap && hero && !reduceMotion && window.matchMedia('(pointer: fine)').matches) {
-    hero.addEventListener('mousemove', event => {
-      const rect = hero.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width - 0.5;
-      const y = (event.clientY - rect.top) / rect.height - 0.5;
-      portraitWrap.style.transform = 'translate3d(' + (-x * 9).toFixed(2) + 'px,' + (-y * 7).toFixed(2) + 'px,0)';
-    });
-    hero.addEventListener('mouseleave', () => {
-      portraitWrap.style.transform = '';
+  const finePointer = window.matchMedia('(pointer: fine)').matches;
+  const motionOK = !reduceMotion && finePointer;
+
+  /* Smooth inertial wheel scrolling (desktop fine pointer only) */
+  if (motionOK) {
+    let target = window.scrollY;
+    let current = target;
+    let rafId = null;
+    let lastTime = 0;
+    let active = false;
+    const maxY = () => Math.max(0, doc.documentElement.scrollHeight - window.innerHeight);
+    const clampY = value => Math.max(0, Math.min(maxY(), value));
+
+    const frame = now => {
+      const dt = Math.min(50, now - lastTime || 16.7);
+      lastTime = now;
+      const factor = 1 - Math.exp(-dt * 0.0042);
+      current += (target - current) * factor;
+      if (Math.abs(target - current) < 0.4) {
+        current = target;
+        window.scrollTo({ top: current, behavior: 'instant' });
+        rafId = null;
+        active = false;
+        return;
+      }
+      window.scrollTo({ top: current, behavior: 'instant' });
+      rafId = window.requestAnimationFrame(frame);
+    };
+
+    window.addEventListener('wheel', event => {
+      if (event.ctrlKey || event.defaultPrevented) return;
+      if (modal.classList.contains('is-open') || !mobileMenu.hidden) return;
+      const targetEl = event.target instanceof Element ? event.target : null;
+      if (targetEl && targetEl.closest('[data-native-scroll]')) return;
+      event.preventDefault();
+      let delta = event.deltaY;
+      if (event.deltaMode === 1) delta *= 16;
+      else if (event.deltaMode === 2) delta *= window.innerHeight;
+      if (!active) {
+        current = window.scrollY;
+        target = current;
+        active = true;
+      }
+      target = clampY(target + delta);
+      if (!rafId) {
+        lastTime = performance.now();
+        rafId = window.requestAnimationFrame(frame);
+      }
+    }, { passive: false });
+
+    window.addEventListener('scroll', () => {
+      if (!active) {
+        target = window.scrollY;
+        current = target;
+      }
+    }, { passive: true });
+
+    window.addEventListener('keydown', event => {
+      if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' '].includes(event.key)) {
+        active = false;
+        target = current = window.scrollY;
+      }
+    }, true);
+
+    doc.addEventListener('click', event => {
+      const link = event.target.closest ? event.target.closest('a[href^="#"]') : null;
+      if (link) {
+        active = false;
+        target = current = window.scrollY;
+      }
     });
   }
+
+  /* Custom cursor */
+  let cursor = null;
+  let cursorDot = null;
+  let cursorRing = null;
+  let cursorLabel = null;
+  let cursorX = -100;
+  let cursorY = -100;
+  let cursorTX = -100;
+  let cursorTY = -100;
+  let cursorMode = '';
+  let cursorVisible = false;
+
+  if (motionOK) {
+    cursor = doc.createElement('div');
+    cursor.className = 'cursor';
+    cursor.setAttribute('aria-hidden', 'true');
+    cursor.innerHTML = '<span class="cursor-dot"></span><span class="cursor-ring"><span class="cursor-label"></span></span>';
+    doc.body.appendChild(cursor);
+    cursorDot = $('.cursor-dot', cursor);
+    cursorRing = $('.cursor-ring', cursor);
+    cursorLabel = $('.cursor-label', cursor);
+    doc.documentElement.classList.add('has-cursor');
+
+    const setCursorMode = (mode, label) => {
+      if (mode === cursorMode) return;
+      cursorMode = mode;
+      cursor.classList.toggle('is-hover', mode === 'hover');
+      cursor.classList.toggle('is-view', mode === 'view');
+      cursor.classList.toggle('is-drag', mode === 'drag');
+      cursorLabel.textContent = label || '';
+    };
+
+    window.addEventListener('pointermove', event => {
+      if (event.pointerType === 'touch') return;
+      cursorTX = event.clientX;
+      cursorTY = event.clientY;
+      if (!cursorVisible) {
+        cursorVisible = true;
+        cursorX = cursorTX;
+        cursorY = cursorTY;
+        cursor.classList.add('is-visible');
+      }
+      const el = event.target instanceof Element ? event.target : null;
+      if (el && el.closest('.work-card-link')) setCursorMode('view', 'VIEW');
+      else if (el && el.closest('.modal.is-open .modal-hero')) setCursorMode('drag', 'DRAG');
+      else if (el && el.closest('a, button, .filter-btn, .moment, .lab-card')) setCursorMode('hover', '');
+      else setCursorMode('', '');
+    }, { passive: true });
+
+    doc.addEventListener('pointerdown', () => cursor.classList.add('is-down'));
+    doc.addEventListener('pointerup', () => cursor.classList.remove('is-down'));
+    doc.documentElement.addEventListener('mouseleave', () => {
+      cursorVisible = false;
+      cursor.classList.remove('is-visible');
+    });
+    doc.documentElement.addEventListener('mouseenter', () => {
+      cursorVisible = true;
+      cursor.classList.add('is-visible');
+    });
+  }
+
+  /* Magnetic buttons */
+  if (motionOK) {
+    $$('.btn, .header-cv').forEach(el => {
+      el.addEventListener('pointermove', event => {
+        const rect = el.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - 0.5;
+        const y = (event.clientY - rect.top) / rect.height - 0.5;
+        el.style.setProperty('--tx', (x * 11).toFixed(2) + 'px');
+        el.style.setProperty('--ty', (y * 8).toFixed(2) + 'px');
+      });
+      el.addEventListener('pointerleave', () => {
+        el.style.setProperty('--tx', '0px');
+        el.style.setProperty('--ty', '0px');
+      });
+    });
+  }
+
+  /* Work card 3D tilt + glare */
+  if (motionOK) {
+    $$('.work-card').forEach(card => {
+      const media = $('.work-media', card);
+      if (!media) return;
+      card.addEventListener('pointerenter', () => card.classList.add('is-tilting'));
+      card.addEventListener('pointermove', event => {
+        const rect = media.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const x = Math.min(Math.max((event.clientX - rect.left) / rect.width, 0), 1);
+        const y = Math.min(Math.max((event.clientY - rect.top) / rect.height, 0), 1);
+        media.style.setProperty('--rx', ((0.5 - y) * 7).toFixed(2) + 'deg');
+        media.style.setProperty('--ry', ((x - 0.5) * 9).toFixed(2) + 'deg');
+        media.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+        media.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+        media.style.setProperty('--imgx', ((x - 0.5) * -10).toFixed(1) + 'px');
+        media.style.setProperty('--imgy', ((y - 0.5) * -8).toFixed(1) + 'px');
+      });
+      card.addEventListener('pointerleave', () => {
+        card.classList.remove('is-tilting');
+        media.style.setProperty('--rx', '0deg');
+        media.style.setProperty('--ry', '0deg');
+        media.style.setProperty('--imgx', '0px');
+        media.style.setProperty('--imgy', '0px');
+      });
+    });
+  }
+
+  /* Hero pointer spotlight + portrait tilt */
+  let heroSpotX = 0.72;
+  let heroSpotY = 0.36;
+  let heroSpotTX = 0.72;
+  let heroSpotTY = 0.36;
+  let heroTiltX = 0;
+  let heroTiltY = 0;
+  let heroTiltTX = 0;
+  let heroTiltTY = 0;
+
+  if (hero && portraitWrap && motionOK) {
+    hero.addEventListener('pointermove', event => {
+      if (event.pointerType === 'touch') return;
+      const rect = hero.getBoundingClientRect();
+      const nx = Math.min(Math.max((event.clientX - rect.left) / rect.width, 0), 1);
+      const ny = Math.min(Math.max((event.clientY - rect.top) / rect.height, 0), 1);
+      heroSpotTX = nx;
+      heroSpotTY = ny;
+      heroTiltTX = (nx - 0.5) * 1.15;
+      heroTiltTY = (ny - 0.5) * 1.15;
+      portraitWrap.classList.add('is-tilting');
+    });
+    hero.addEventListener('pointerleave', () => {
+      heroTiltTX = 0;
+      heroTiltTY = 0;
+      heroSpotTX = 0.72;
+      heroSpotTY = 0.36;
+      portraitWrap.classList.remove('is-tilting');
+    });
+  }
+
+  /* Scroll-reactive ticker */
+  const ticker = $('.ticker');
+  const tickerTrack = $('.ticker-track');
+  let tickerHalf = 0;
+  let tickerX = 0;
+  const measureTicker = () => {
+    if (tickerTrack) tickerHalf = tickerTrack.scrollWidth / 2;
+  };
+  if (ticker && tickerTrack && !reduceMotion) {
+    ticker.classList.add('is-live');
+    measureTicker();
+    window.addEventListener('resize', measureTicker);
+    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(measureTicker);
+  }
+
+  /* Single rAF loop for smooth cursor, hero motion and ticker */
+  let lastFrame = performance.now();
+  let lastLoopScroll = window.scrollY;
+  let scrollBoost = 0;
+
+  function motionLoop(now) {
+    const dt = Math.min(50, now - lastFrame || 16.7);
+    lastFrame = now;
+
+    if (cursor) {
+      const follow = 1 - Math.exp(-dt * 0.016);
+      cursorX += (cursorTX - cursorX) * follow;
+      cursorY += (cursorTY - cursorY) * follow;
+      cursorDot.style.transform = 'translate3d(' + cursorTX + 'px,' + cursorTY + 'px,0)';
+      cursorRing.style.transform = 'translate3d(' + cursorX.toFixed(2) + 'px,' + cursorY.toFixed(2) + 'px,0)';
+    }
+
+    if (hero && portraitWrap && motionOK) {
+      const follow = 1 - Math.exp(-dt * 0.013);
+      heroTiltX += (heroTiltTX - heroTiltX) * follow;
+      heroTiltY += (heroTiltTY - heroTiltY) * follow;
+      heroSpotX += (heroSpotTX - heroSpotX) * follow;
+      heroSpotY += (heroSpotTY - heroSpotY) * follow;
+      portraitWrap.style.transform = 'perspective(1100px) translate3d(' +
+        (-heroTiltX * 16).toFixed(2) + 'px,' +
+        (-heroTiltY * 12).toFixed(2) + 'px,0) rotateX(' +
+        (heroTiltY * 6).toFixed(2) + 'deg) rotateY(' +
+        (heroTiltX * 8).toFixed(2) + 'deg)';
+      portraitWrap.style.setProperty('--px', (heroTiltX * 26).toFixed(1) + 'px');
+      portraitWrap.style.setProperty('--py', (heroTiltY * 22).toFixed(1) + 'px');
+      hero.style.setProperty('--hero-mx', (heroSpotX * 100).toFixed(1) + '%');
+      hero.style.setProperty('--hero-my', (heroSpotY * 100).toFixed(1) + '%');
+    }
+
+    if (ticker && tickerTrack && !reduceMotion) {
+      if (!tickerHalf) measureTicker();
+      const yNow = window.scrollY;
+      const dy = Math.abs(yNow - lastLoopScroll);
+      lastLoopScroll = yNow;
+      const boostTarget = Math.min(dy * 0.16, 3.2);
+      scrollBoost += (boostTarget - scrollBoost) * 0.1;
+      if (tickerHalf > 0) {
+        const hovered = ticker.matches(':hover');
+        const blocked = modal.classList.contains('is-open') || !mobileMenu.hidden;
+        const speed = (0.68 + scrollBoost) * (hovered ? 0.22 : 1) * (blocked ? 0.18 : 1);
+        tickerX += speed * (dt / 16.67);
+        if (tickerX >= tickerHalf) tickerX -= tickerHalf;
+        tickerTrack.style.transform = 'translate3d(' + (-tickerX).toFixed(2) + 'px,0,0)';
+      }
+    }
+
+    window.requestAnimationFrame(motionLoop);
+  }
+
+  if (!reduceMotion) window.requestAnimationFrame(motionLoop);
 })();
