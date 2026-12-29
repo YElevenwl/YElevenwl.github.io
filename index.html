@@ -15,10 +15,39 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23e0653f'/%3E%3Ctext x='32' y='45' font-family='SimSun,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23fff8ec'%3E叶%3C/text%3E%3C/svg%3E">
   <link rel="preload" as="image" href="assets/img/portrait-hero.jpg">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/future.css">
   <script>document.documentElement.classList.add('js');</script>
   <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/future.js"></script>
 </head>
 <body>
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot-inner">
+      <p class="boot-kicker"><span class="boot-dot"></span>HOLOGRAPHIC ARCHIVE / 2026</p>
+      <h2 class="boot-title">WENLAI&nbsp;YE</h2>
+      <pre class="boot-log" id="bootLog"></pre>
+      <div class="boot-bar"><i id="bootBar"></i></div>
+      <p class="boot-hint" id="bootHint">点击任意处启用界面音效 · CLICK ANYWHERE FOR SOUND</p>
+    </div>
+  </div>
+
+  <canvas class="field-canvas" id="fieldCanvas" aria-hidden="true"></canvas>
+
+  <div class="hud" aria-hidden="true">
+    <span class="hud-corner hud-tl"></span>
+    <span class="hud-corner hud-tr"></span>
+    <span class="hud-corner hud-bl"></span>
+    <span class="hud-corner hud-br"></span>
+    <span class="hud-scan"></span>
+    <div class="hud-telemetry">
+      <span><b>LAT</b> 20.03°N · <b>LON</b> 110.33°E</span>
+      <span><b>SYS</b> <i class="hud-live"></i>ONLINE</span>
+      <span><b>SCROLL</b> <em id="hudScroll">000</em>%</span>
+      <span><b>TIME</b> <em id="hudClock">--:--:--</em> HKT</span>
+    </div>
+    <nav class="hud-rail" id="hudRail"></nav>
+  </div>
+
   <a class="skip-link" href="#main">跳到主要内容</a>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <div class="grain" aria-hidden="true"></div>
@@ -38,6 +67,10 @@
         <a href="#contact" data-nav="contact">联系<span>Contact</span></a>
       </nav>
       <div class="header-actions">
+        <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="开启界面音效">
+          <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="sound-text">SOUND OFF</span>
+        </button>
         <a class="header-cv" href="assets/docs/叶文来简历通用2026.12.pdf" download>简历 PDF <span aria-hidden="true">↓</span></a>
         <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="打开菜单">
           <span></span><span></span>
