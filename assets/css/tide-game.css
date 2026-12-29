@@ -1,0 +1,1088 @@
+/* =========================================================
+   《潮汐寻踪 · TIDE ARCHIVE》小游戏样式
+   ========================================================= */
+
+/* ---------- 站内入口：首屏按钮与专题卡 ---------- */
+
+.hero-cta .btn {
+  padding: 13px 18px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+
+.btn-game {
+  border: 1px solid rgba(216, 192, 122, 0.6);
+  background: rgba(216, 192, 122, 0.12);
+  color: #f4df9e;
+  box-shadow: 0 0 24px rgba(216, 192, 122, 0.14);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.btn-game:hover {
+  background: rgba(216, 192, 122, 0.22);
+  border-color: #f4df9e;
+  color: #fff6d6;
+}
+
+.play-section {
+  position: relative;
+  padding: 84px 0;
+  background: rgba(2, 8, 13, 0.86);
+  color: var(--paper);
+  border-top: 1px solid rgba(92, 242, 226, 0.14);
+  border-bottom: 1px solid rgba(92, 242, 226, 0.14);
+  overflow: hidden;
+}
+
+.play-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 80% at 82% 50%, rgba(92, 242, 226, 0.11), transparent 70%),
+    radial-gradient(40% 70% at 10% 20%, rgba(139, 123, 255, 0.08), transparent 70%);
+}
+
+.play-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 72px);
+  padding: clamp(28px, 4vw, 56px);
+  border: 1px solid rgba(92, 242, 226, 0.24);
+  background:
+    linear-gradient(135deg, rgba(9, 28, 36, 0.88), rgba(3, 12, 18, 0.92)),
+    radial-gradient(circle at 80% 50%, rgba(92, 242, 226, 0.12), transparent 60%);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.35), inset 0 0 60px rgba(92, 242, 226, 0.04);
+}
+
+.play-card::before,
+.play-card::after {
+  content: "";
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  pointer-events: none;
+}
+
+.play-card::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid var(--neon);
+  border-left: 2px solid var(--neon);
+}
+
+.play-card::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid var(--neon);
+  border-right: 2px solid var(--neon);
+}
+
+.play-kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.26em;
+  color: var(--neon);
+}
+
+.play-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--neon);
+  box-shadow: 0 0 12px var(--neon);
+  animation: hudPulse 1.8s ease-in-out infinite;
+}
+
+.play-title {
+  margin: 0;
+  font-family: var(--serif-cn);
+  font-size: clamp(2rem, 3.8vw, 3.4rem);
+  font-weight: 600;
+  line-height: 1.28;
+  color: #eef7f8;
+}
+
+.play-title em {
+  font-style: normal;
+  color: var(--neon);
+  text-shadow: 0 0 30px rgba(92, 242, 226, 0.3);
+}
+
+.play-desc {
+  margin: 20px 0 0;
+  max-width: 580px;
+  font-size: 15px;
+  line-height: 1.85;
+  color: rgba(210, 232, 236, 0.78);
+}
+
+.play-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.btn-game-lg {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 28px;
+  border: 1px solid var(--neon);
+  background: linear-gradient(104deg, #8ff8ef, var(--neon));
+  color: #04222a;
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(92, 242, 226, 0.4), 0 12px 40px rgba(92, 242, 226, 0.25);
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+
+.btn-game-lg:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 0 1px var(--neon), 0 18px 50px rgba(92, 242, 226, 0.42);
+}
+
+.play-best {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: rgba(216, 192, 122, 0.9);
+}
+
+.play-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: rgba(160, 215, 224, 0.58);
+}
+
+/* 右侧装饰雷达盘 */
+.play-visual {
+  position: relative;
+  aspect-ratio: 1;
+  width: min(360px, 100%);
+  margin-inline: auto;
+}
+
+.play-radar {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 1px solid rgba(92, 242, 226, 0.32);
+  border-radius: 50%;
+  background:
+    repeating-radial-gradient(circle at 50% 50%, transparent 0 44px, rgba(92, 242, 226, 0.14) 44px 45px),
+    linear-gradient(90deg, transparent 49.8%, rgba(92, 242, 226, 0.16) 50%, transparent 50.2%),
+    linear-gradient(0deg, transparent 49.8%, rgba(92, 242, 226, 0.16) 50%, transparent 50.2%),
+    radial-gradient(circle at 50% 50%, rgba(92, 242, 226, 0.08), rgba(2, 10, 14, 0.6));
+  box-shadow: 0 0 60px rgba(92, 242, 226, 0.12) inset;
+  overflow: hidden;
+}
+
+.play-sweep {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, rgba(92, 242, 226, 0.36), rgba(92, 242, 226, 0.05) 22%, transparent 25%);
+  animation: playSweep 5s linear infinite;
+}
+
+@keyframes playSweep {
+  to { transform: rotate(360deg); }
+}
+
+.play-node {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
+  transform: rotate(45deg);
+  border: 1px solid var(--c, #5cf2e2);
+  background: color-mix(in srgb, var(--c, #5cf2e2) 30%, transparent);
+  box-shadow: 0 0 14px var(--c, #5cf2e2);
+  animation: playNodePulse 2.6s ease-in-out infinite;
+  animation-delay: var(--d, 0s);
+}
+
+@keyframes playNodePulse {
+  0%, 100% { opacity: 1; transform: rotate(45deg) scale(1); }
+  50% { opacity: 0.45; transform: rotate(45deg) scale(0.78); }
+}
+
+.play-center-ship {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin: -8px 0 0 -8px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 18px #5cf2e2, 0 0 40px #5cf2e2;
+}
+
+/* ---------- 游戏全屏层 ---------- */
+
+body.game-open {
+  overflow: hidden !important;
+}
+
+.tg-root {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  overflow: hidden;
+  background: #020a0f;
+  color: #e8f7f8;
+  font-family: var(--sans);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.tg-root[hidden] {
+  display: none !important;
+}
+
+.tg-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.tg-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 160px rgba(0, 4, 8, 0.7);
+}
+
+.tg-flash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle at 50% 50%, transparent 40%, rgba(255, 70, 50, 0.45) 100%);
+  transition: opacity 0.35s ease-out;
+}
+
+.tg-flash.is-hit {
+  opacity: 1;
+  transition: none;
+}
+
+.tg-root button {
+  cursor: pointer;
+  font-family: var(--mono);
+}
+
+/* 顶栏 */
+.tg-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 22px;
+  background: linear-gradient(180deg, rgba(2, 10, 16, 0.92), rgba(2, 10, 16, 0.45) 70%, transparent);
+  pointer-events: none;
+}
+
+.tg-top > * {
+  pointer-events: auto;
+}
+
+.tg-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.tg-brand-tag {
+  padding: 3px 8px;
+  border: 1px solid rgba(92, 242, 226, 0.4);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--neon);
+}
+
+.tg-brand strong {
+  font-family: var(--serif-cn);
+  font-size: 20px;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+}
+
+.tg-stats {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.tg-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 64px;
+}
+
+.tg-stat small {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: rgba(150, 220, 230, 0.6);
+}
+
+.tg-stat b {
+  font-family: var(--mono);
+  font-size: 26px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+  color: #f2fcfd;
+  text-shadow: 0 0 18px rgba(92, 242, 226, 0.35);
+}
+
+.tg-stat-score b {
+  color: var(--neon);
+}
+
+.tg-stat b.is-warn {
+  color: var(--coral);
+  animation: hudPulse 0.6s ease-in-out infinite;
+}
+
+.tg-combo {
+  padding: 5px 12px;
+  border: 1px solid rgba(216, 192, 122, 0.55);
+  background: rgba(216, 192, 122, 0.14);
+  color: #f6d98a;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.25s, transform 0.25s;
+}
+
+.tg-combo.is-on {
+  opacity: 1;
+  transform: none;
+}
+
+.tg-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tg-icon-btn {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(92, 242, 226, 0.28);
+  background: rgba(4, 20, 28, 0.72);
+  color: rgba(210, 245, 248, 0.88);
+  font-size: 14px;
+  transition: border-color 0.3s, background 0.3s;
+}
+
+.tg-icon-btn:hover {
+  border-color: var(--neon);
+  background: rgba(92, 242, 226, 0.14);
+}
+
+.tg-close:hover {
+  border-color: var(--coral);
+  background: rgba(255, 106, 69, 0.18);
+}
+
+.tg-sound-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+}
+
+.tg-sound-bars i {
+  width: 2px;
+  height: 4px;
+  background: currentColor;
+}
+
+.tg-icon-btn[aria-pressed="true"] {
+  color: var(--neon);
+  border-color: rgba(92, 242, 226, 0.55);
+}
+
+.tg-icon-btn[aria-pressed="true"] .tg-sound-bars i {
+  animation: soundBar 1s ease-in-out infinite;
+}
+
+.tg-sound-bars i:nth-child(2) { animation-delay: 0.2s; }
+.tg-sound-bars i:nth-child(3) { animation-delay: 0.4s; }
+
+/* 左侧碎片栏 */
+.tg-shards {
+  position: absolute;
+  left: 22px;
+  top: 88px;
+  z-index: 4;
+  width: 204px;
+  padding: 12px 14px;
+  border: 1px solid rgba(92, 242, 226, 0.16);
+  background: rgba(3, 14, 20, 0.6);
+  backdrop-filter: blur(6px);
+  pointer-events: none;
+}
+
+.tg-shards-title {
+  margin: 0 0 10px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: rgba(160, 220, 230, 0.72);
+  display: flex;
+  justify-content: space-between;
+}
+
+.tg-shards-title b {
+  color: var(--neon);
+}
+
+.tg-shards ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.tg-shards li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  color: rgba(186, 218, 224, 0.56);
+  transition: color 0.35s;
+}
+
+.tg-shards li i {
+  width: 9px;
+  height: 9px;
+  flex: none;
+  transform: rotate(45deg);
+  border: 1px solid rgba(170, 210, 220, 0.35);
+  transition: all 0.35s;
+}
+
+.tg-shards li.is-got {
+  color: #e9fbfa;
+}
+
+.tg-shards li.is-got i {
+  border-color: var(--c, var(--neon));
+  background: var(--c, var(--neon));
+  box-shadow: 0 0 10px var(--c, var(--neon));
+}
+
+/* 顶部提示卡 */
+.tg-toasts {
+  position: absolute;
+  top: 82px;
+  left: 50%;
+  z-index: 6;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+  width: min(480px, 90vw);
+}
+
+.tg-toast {
+  width: 100%;
+  padding: 10px 16px;
+  border: 1px solid var(--c, rgba(92, 242, 226, 0.5));
+  background: rgba(3, 18, 26, 0.88);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), 0 0 24px rgba(92, 242, 226, 0.12);
+  animation: tgToastIn 0.38s var(--ease-out) both, tgToastOut 0.4s ease-in 2.8s forwards;
+}
+
+.tg-toast b {
+  display: block;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--c, var(--neon));
+}
+
+.tg-toast span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: rgba(220, 240, 244, 0.86);
+}
+
+@keyframes tgToastIn {
+  from { opacity: 0; transform: translateY(-12px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes tgToastOut {
+  to { opacity: 0; transform: translateY(-8px); }
+}
+
+/* 左下仪表 */
+.tg-dash {
+  position: absolute;
+  left: 22px;
+  bottom: 22px;
+  z-index: 4;
+  width: 248px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid rgba(92, 242, 226, 0.16);
+  background: rgba(3, 14, 20, 0.66);
+  backdrop-filter: blur(6px);
+  pointer-events: none;
+}
+
+.tg-gauge-head {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: rgba(190, 232, 238, 0.82);
+  margin-bottom: 5px;
+}
+
+.tg-gauge-head span:last-child {
+  color: rgba(150, 220, 230, 0.6);
+}
+
+.tg-gauge-bar {
+  height: 4px;
+  background: rgba(92, 242, 226, 0.12);
+  overflow: hidden;
+}
+
+.tg-gauge-bar i {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: left center;
+  transform: scaleX(1);
+}
+
+.tg-tide-bar i {
+  background: linear-gradient(90deg, var(--coral), var(--neon));
+}
+
+.tg-hull-bar i {
+  background: linear-gradient(90deg, #ff5a45, #7df2c6);
+}
+
+.tg-sonar-bar i {
+  background: var(--neon);
+}
+
+/* 右下雷达 + 声呐按钮 */
+.tg-radar-box {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  z-index: 5;
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+.tg-sonar-btn {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  border: 1px solid rgba(92, 242, 226, 0.65);
+  background: radial-gradient(circle, rgba(92, 242, 226, 0.22), rgba(4, 22, 30, 0.9));
+  color: var(--neon);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  box-shadow: 0 0 24px rgba(92, 242, 226, 0.22);
+  transition: transform 0.2s, opacity 0.3s, box-shadow 0.3s;
+}
+
+.tg-sonar-btn span {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.tg-sonar-btn small {
+  font-size: 8px;
+  letter-spacing: 0.2em;
+  opacity: 0.7;
+}
+
+.tg-sonar-btn:active {
+  transform: scale(0.94);
+}
+
+.tg-sonar-btn.is-cd {
+  opacity: 0.62;
+  box-shadow: none;
+}
+
+.tg-radar-wrap {
+  position: relative;
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  border: 1px solid rgba(92, 242, 226, 0.35);
+  background: rgba(2, 12, 18, 0.82);
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(92, 242, 226, 0.12);
+}
+
+.tg-radar-wrap canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.tg-radar-label {
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: 0.2em;
+  color: rgba(150, 220, 230, 0.5);
+  pointer-events: none;
+}
+
+/* 触屏摇杆 */
+.tg-joy {
+  position: absolute;
+  z-index: 5;
+  width: 108px;
+  height: 108px;
+  margin: -54px 0 0 -54px;
+  border: 1px solid rgba(92, 242, 226, 0.45);
+  border-radius: 50%;
+  background: rgba(92, 242, 226, 0.07);
+  pointer-events: none;
+  display: none;
+}
+
+.tg-joy.is-on {
+  display: block;
+}
+
+.tg-joy i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  border-radius: 50%;
+  background: rgba(92, 242, 226, 0.4);
+  border: 1px solid var(--neon);
+  box-shadow: 0 0 20px rgba(92, 242, 226, 0.4);
+}
+
+/* 覆盖层面板 */
+.tg-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(70% 70% at 50% 45%, rgba(4, 24, 32, 0.55), rgba(1, 7, 12, 0.88));
+  backdrop-filter: blur(6px);
+  overflow-y: auto;
+  touch-action: pan-y;
+}
+
+.tg-overlay[hidden] {
+  display: none !important;
+}
+
+.tg-panel {
+  width: min(620px, 100%);
+  padding: clamp(24px, 3.5vw, 42px);
+  border: 1px solid rgba(92, 242, 226, 0.34);
+  background: linear-gradient(160deg, rgba(7, 26, 34, 0.94), rgba(2, 12, 18, 0.96));
+  box-shadow: 0 40px 120px rgba(0, 0, 0, 0.6), 0 0 80px rgba(92, 242, 226, 0.08);
+  animation: tgPanelIn 0.5s var(--ease-out) both;
+}
+
+@keyframes tgPanelIn {
+  from { opacity: 0; transform: translateY(20px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+.tg-kicker {
+  margin: 0 0 10px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.26em;
+  color: var(--neon);
+}
+
+.tg-title {
+  margin: 0;
+  font-family: var(--serif-cn);
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  color: #f2fbfb;
+  text-shadow: 0 0 36px rgba(92, 242, 226, 0.28);
+}
+
+.tg-subtitle {
+  margin: 16px 0 0;
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: rgba(208, 234, 238, 0.84);
+}
+
+.tg-rules {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.tg-rules > div {
+  padding: 12px 13px;
+  border: 1px solid rgba(92, 242, 226, 0.16);
+  background: rgba(92, 242, 226, 0.04);
+}
+
+.tg-rules b {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--neon);
+}
+
+.tg-rules p {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.7;
+  color: rgba(200, 228, 234, 0.78);
+}
+
+.tg-rules em {
+  font-style: normal;
+  color: var(--neon);
+}
+
+.tg-best {
+  margin-top: 18px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: #f4d48c;
+}
+
+.tg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.tg-btn {
+  padding: 13px 22px;
+  border: 1px solid rgba(92, 242, 226, 0.4);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  transition: background 0.25s, box-shadow 0.25s, transform 0.2s;
+}
+
+.tg-btn:active {
+  transform: scale(0.97);
+}
+
+.tg-btn-primary {
+  background: linear-gradient(104deg, #8ff8ef, var(--neon));
+  color: #04222a;
+  font-weight: 700;
+  border-color: var(--neon);
+  box-shadow: 0 10px 30px rgba(92, 242, 226, 0.25);
+}
+
+.tg-btn-primary:hover {
+  box-shadow: 0 14px 42px rgba(92, 242, 226, 0.42);
+}
+
+.tg-btn-ghost {
+  background: rgba(92, 242, 226, 0.06);
+  color: #d7f5f7;
+}
+
+.tg-btn-ghost:hover {
+  background: rgba(92, 242, 226, 0.16);
+}
+
+.tg-tip {
+  margin: 16px 0 0;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: rgba(150, 210, 220, 0.52);
+}
+
+/* 结算 */
+.tg-result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.tg-rank {
+  width: 74px;
+  height: 74px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--neon);
+  color: var(--neon);
+  font-family: var(--mono);
+  font-size: 40px;
+  font-weight: 700;
+  text-shadow: 0 0 20px rgba(92, 242, 226, 0.6);
+  box-shadow: 0 0 30px rgba(92, 242, 226, 0.22), inset 0 0 20px rgba(92, 242, 226, 0.12);
+  transform: rotate(-6deg);
+}
+
+.tg-result-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.tg-result-metrics > div {
+  padding: 10px 12px;
+  border-left: 2px solid rgba(92, 242, 226, 0.45);
+  background: rgba(92, 242, 226, 0.05);
+}
+
+.tg-result-metrics small {
+  display: block;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: rgba(160, 215, 224, 0.7);
+}
+
+.tg-result-metrics b {
+  display: block;
+  margin-top: 3px;
+  font-family: var(--mono);
+  font-size: 22px;
+  color: #f0fbfc;
+}
+
+.tg-result-sub {
+  margin: 18px 0 10px;
+  font-size: 13px;
+  color: rgba(200, 230, 236, 0.78);
+}
+
+.tg-result-shards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tg-chip {
+  padding: 7px 11px;
+  border: 1px solid var(--c, var(--neon));
+  background: rgba(92, 242, 226, 0.07);
+  color: #eafcfb;
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  transition: background 0.25s, transform 0.2s;
+}
+
+.tg-chip:hover {
+  background: rgba(92, 242, 226, 0.2);
+  transform: translateY(-1px);
+}
+
+.tg-chip.is-locked {
+  border-color: rgba(160, 200, 210, 0.18);
+  background: transparent;
+  color: rgba(170, 200, 210, 0.35);
+  cursor: not-allowed;
+}
+
+/* 响应式 */
+@media (max-width: 980px) {
+  .play-card {
+    grid-template-columns: 1fr;
+  }
+
+  .play-visual {
+    width: min(280px, 80vw);
+  }
+
+  .tg-shards {
+    display: none;
+  }
+
+  .tg-brand-tag {
+    display: none;
+  }
+
+  .tg-brand strong {
+    font-size: 16px;
+  }
+
+  .tg-stats {
+    gap: 14px;
+  }
+
+  .tg-stat b {
+    font-size: 20px;
+  }
+
+  .tg-stat small {
+    font-size: 8px;
+  }
+
+  .tg-combo {
+    position: absolute;
+    top: 62px;
+    left: 22px;
+    font-size: 11px;
+  }
+
+  .tg-dash {
+    left: 12px;
+    bottom: 12px;
+    width: 172px;
+    padding: 9px 10px;
+    gap: 7px;
+  }
+
+  .tg-gauge-head {
+    font-size: 9px;
+  }
+
+  .tg-radar-box {
+    right: 12px;
+    bottom: 12px;
+    gap: 8px;
+  }
+
+  .tg-radar-wrap {
+    width: 92px;
+    height: 92px;
+  }
+
+  .tg-sonar-btn {
+    position: absolute;
+    bottom: 106px;
+    right: 0;
+    width: 78px;
+    height: 78px;
+  }
+
+  .tg-rules {
+    grid-template-columns: 1fr;
+  }
+
+  .tg-result-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tg-toasts {
+    top: 68px;
+  }
+}
+
+@media (max-width: 600px) {
+  .tg-top {
+    padding: 12px 14px;
+    gap: 10px;
+  }
+
+  .tg-brand {
+    display: none;
+  }
+
+  .tg-stats {
+    flex: 1;
+    justify-content: flex-start;
+    gap: 20px;
+  }
+
+  .tg-stat {
+    min-width: 0;
+  }
+
+  .tg-icon-btn {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .play-sweep,
+  .play-node,
+  .play-dot,
+  .tg-icon-btn[aria-pressed="true"] .tg-sound-bars i {
+    animation: none !important;
+  }
+
+  .tg-panel,
+  .tg-toast {
+    animation: none !important;
+  }
+}

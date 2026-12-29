@@ -16,9 +16,11 @@
   <link rel="preload" as="image" href="assets/img/portrait-hero.jpg">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/future.css">
+  <link rel="stylesheet" href="assets/css/tide-game.css">
   <script>document.documentElement.classList.add('js');</script>
   <script defer src="assets/js/main.js"></script>
   <script defer src="assets/js/future.js"></script>
+  <script defer src="assets/js/tide-game.js"></script>
 </head>
 <body>
   <div class="boot" id="boot" aria-hidden="true">
@@ -128,6 +130,7 @@
           <p class="hero-intro">海南师范大学旅游管理 2024 级本科生。以文旅为起点，以 AI 为方法，在策划、代码与跨文化现场之间，交付能被打开、被使用、被检验的结果。</p>
           <div class="hero-cta">
             <a class="btn btn-primary" href="#works">查看精选作品 <span aria-hidden="true">↗</span></a>
+            <button type="button" class="btn btn-game" data-open-tide>▶ 玩一局小游戏</button>
             <a class="btn btn-ghost" href="assets/docs/叶文来简历通用2026.12.pdf" download>下载简历 <span aria-hidden="true">↓</span></a>
           </div>
           <p class="hero-status"><span class="status-dot" aria-hidden="true"></span>开放实习与项目合作 · 文旅策划 / AI 应用 / 内容与项目助理</p>
@@ -341,6 +344,42 @@
     </section>
 
     <!-- ============ WORKS ============ -->
+    <!-- ============ PLAYABLE MINI GAME ============ -->
+    <section class="play-section" id="play" aria-labelledby="play-title">
+      <div class="container">
+        <div class="play-card reveal">
+          <div class="play-copy">
+            <p class="play-kicker"><span class="play-dot"></span>PLAYABLE ARCHIVE / 可玩的作品集</p>
+            <h2 id="play-title" class="play-title">把潮汐握在手里，<br><em>把村庄唤回来。</em></h2>
+            <p class="play-desc">这是我主作品《潮落见村》的衍生小游戏：驾驶声呐探测艇潜入 1605 年沉入海底的东寨港村落，在退潮窗口双倍积分、用声呐穿透涨潮水雾、躲开暗流漩涡。在 100 秒内集齐 8 枚记忆碎片即可点亮村庄——每一枚碎片，都是一份真实交付的作品。</p>
+            <div class="play-actions">
+              <button type="button" class="btn-game-lg" data-open-tide>▶ 开始下潜 · 玩一局</button>
+              <span class="play-best" id="playBest">最佳纪录 · 等你挑战</span>
+            </div>
+            <ul class="play-keys">
+              <li>WASD / 方向键 / 按住画面移动</li>
+              <li>SPACE 或右键发射声呐</li>
+              <li>手机触屏虚拟摇杆</li>
+            </ul>
+          </div>
+          <div class="play-visual" aria-hidden="true">
+            <div class="play-radar">
+              <div class="play-sweep"></div>
+              <span class="play-node" style="left:31%;top:29%;--c:#5cf2e2;--d:0s"></span>
+              <span class="play-node" style="left:52%;top:19%;--c:#9b8dff;--d:.3s"></span>
+              <span class="play-node" style="left:73%;top:31%;--c:#ff7a52;--d:.6s"></span>
+              <span class="play-node" style="left:79%;top:57%;--c:#f4d48c;--d:.9s"></span>
+              <span class="play-node" style="left:63%;top:79%;--c:#5cf2e2;--d:1.2s"></span>
+              <span class="play-node" style="left:35%;top:77%;--c:#ff6a45;--d:1.5s"></span>
+              <span class="play-node" style="left:21%;top:53%;--c:#9b8dff;--d:1.8s"></span>
+              <span class="play-node" style="left:22%;top:36%;--c:#7be6ff;--d:2.1s"></span>
+              <span class="play-center-ship"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="works section-light" id="works" aria-labelledby="works-title">
       <div class="container">
         <header class="section-head reveal" data-num="02">
@@ -1250,6 +1289,115 @@
             <span class="modal-count" id="modalCount"></span>
             <button class="modal-nav-btn" id="modalNext" type="button">下一个案例 →</button>
           </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ TIDE GAME ============ -->
+  <div class="tg-root" id="tideGame" hidden data-native-scroll aria-hidden="true">
+    <canvas class="tg-canvas" id="tgCanvas"></canvas>
+    <div class="tg-vignette" aria-hidden="true"></div>
+    <div class="tg-flash" id="tgFlash" aria-hidden="true"></div>
+
+    <div class="tg-top">
+      <div class="tg-brand">
+        <span class="tg-brand-tag">TIDE ARCHIVE</span>
+        <strong>潮汐寻踪</strong>
+      </div>
+      <div class="tg-stats">
+        <div class="tg-stat tg-stat-score"><small>SCORE 得分</small><b id="tgScore">00000</b></div>
+        <div class="tg-stat"><small>TIME 剩余</small><b id="tgTime">100</b></div>
+        <div class="tg-combo" id="tgCombo">连击 ×2</div>
+      </div>
+      <div class="tg-controls">
+        <button type="button" class="tg-icon-btn" id="tgSoundBtn" aria-pressed="false" aria-label="切换音效">
+          <span class="tg-sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+        <button type="button" class="tg-icon-btn" id="tgPauseBtn" aria-label="暂停游戏">Ⅱ</button>
+        <button type="button" class="tg-icon-btn tg-close" id="tgCloseBtn" aria-label="退出游戏">✕</button>
+      </div>
+    </div>
+
+    <aside class="tg-shards" aria-label="记忆碎片收集进度">
+      <p class="tg-shards-title">记忆碎片 <b id="tgShardCount">0/8</b></p>
+      <ul id="tgShardList"></ul>
+    </aside>
+
+    <div class="tg-toasts" id="tgToasts" aria-live="polite"></div>
+
+    <div class="tg-dash">
+      <div class="tg-gauge">
+        <div class="tg-gauge-head"><span id="tgTideLabel">退潮窗口 · 双倍积分</span><span id="tgTidePct">0%</span></div>
+        <div class="tg-gauge-bar tg-tide-bar"><i id="tgTideBar"></i></div>
+      </div>
+      <div class="tg-gauge">
+        <div class="tg-gauge-head"><span>船体完整度 HULL</span><span id="tgHullText">100%</span></div>
+        <div class="tg-gauge-bar tg-hull-bar"><i id="tgHullBar"></i></div>
+      </div>
+      <div class="tg-gauge">
+        <div class="tg-gauge-head"><span>声呐脉冲 [SPACE]</span><span id="tgSonarText">就绪</span></div>
+        <div class="tg-gauge-bar tg-sonar-bar"><i id="tgSonarBar"></i></div>
+      </div>
+    </div>
+
+    <div class="tg-radar-box">
+      <button type="button" class="tg-sonar-btn" id="tgSonarBtn"><span>声呐</span><small>PULSE</small></button>
+      <div class="tg-radar-wrap"><canvas id="tgRadar" width="300" height="300"></canvas><span class="tg-radar-label">SONAR MAP</span></div>
+    </div>
+
+    <div class="tg-joy" id="tgJoy" aria-hidden="true"><i id="tgJoyKnob"></i></div>
+
+    <div class="tg-overlay" id="tgStartScreen">
+      <div class="tg-panel tg-start-panel">
+        <p class="tg-kicker">INTERACTIVE CASE · 可玩的作品集</p>
+        <h2 class="tg-title">潮汐寻踪</h2>
+        <p class="tg-subtitle">1605 年，琼北大地震将东寨港的村庄沉入海底。驾驶探测艇穿过潮汐与暗流，在 100 秒内找回 8 枚记忆碎片，把海底村庄重新点亮。</p>
+        <div class="tg-rules">
+          <div><b>01 / 驾驶</b><p>WASD / 方向键 / 按住画面移动，触屏用虚拟摇杆。潜艇旁的箭头与屏幕边缘标记会指引方向。</p></div>
+          <div><b>02 / 潮汐</b><p><em>退潮窗口</em>积分翻倍、航速提升；涨潮期水雾变浓、暗流拉扯更强，也会把房屋推回黑暗。</p></div>
+          <div><b>03 / 声呐</b><p>按 SPACE / 右键或右下按钮发射声呐，穿透水雾标出所有碎片；小心红色暗流漩涡！</p></div>
+        </div>
+        <div class="tg-best" id="tgBestLine">最佳纪录 · 尚未出航</div>
+        <div class="tg-actions">
+          <button type="button" class="tg-btn tg-btn-primary" id="tgStartBtn">开始下潜 ▶</button>
+          <button type="button" class="tg-btn tg-btn-ghost" data-tg-close>返回网站</button>
+        </div>
+        <p class="tg-tip">建议开启声音体验声呐回声 · 集齐 8 枚碎片即可唤醒村庄</p>
+      </div>
+    </div>
+
+    <div class="tg-overlay" id="tgPauseScreen" hidden>
+      <div class="tg-panel">
+        <p class="tg-kicker">PAUSED / 已暂停</p>
+        <h2 class="tg-title">悬停于潮汐之间</h2>
+        <div class="tg-actions">
+          <button type="button" class="tg-btn tg-btn-primary" id="tgResumeBtn">继续下潜 ▶</button>
+          <button type="button" class="tg-btn tg-btn-ghost" id="tgRestartBtn1">重新开始</button>
+          <button type="button" class="tg-btn tg-btn-ghost" data-tg-close>退出</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="tg-overlay" id="tgResultScreen" hidden>
+      <div class="tg-panel tg-result-panel">
+        <p class="tg-kicker" id="tgResultKicker">VILLAGE AWAKENED</p>
+        <div class="tg-result-head">
+          <h2 class="tg-title" id="tgResultTitle">海底村庄，已被你点亮。</h2>
+          <div class="tg-rank" id="tgRank">S</div>
+        </div>
+        <div class="tg-result-metrics">
+          <div><small>总得分</small><b id="tgFinalScore">0</b></div>
+          <div><small>收集碎片</small><b id="tgFinalShards">0/8</b></div>
+          <div><small>最高连击</small><b id="tgFinalCombo">×1</b></div>
+          <div><small>最佳纪录</small><b id="tgBestScore">0</b></div>
+        </div>
+        <p class="tg-result-sub" id="tgResultSub">每枚碎片都对应一件真实作品 —— 点击碎片可直接查看完整案例。</p>
+        <div class="tg-result-shards" id="tgResultShards"></div>
+        <div class="tg-actions">
+          <button type="button" class="tg-btn tg-btn-primary" id="tgRetryBtn">再来一局 ↻</button>
+          <button type="button" class="tg-btn tg-btn-ghost" id="tgOpenChaoluoBtn">看《潮落见村》原作</button>
+          <button type="button" class="tg-btn tg-btn-ghost" data-tg-close>返回网站</button>
         </div>
       </div>
     </div>

@@ -144,11 +144,41 @@
 
     function paint() {
       const btn = $('#soundToggle');
-      if (!btn) return;
-      btn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
-      btn.setAttribute('aria-label', enabled ? '关闭界面音效' : '开启界面音效');
-      const text = $('.sound-text', btn);
-      if (text) text.textContent = enabled ? 'SOUND ON' : 'SOUND OFF';
+      if (btn) {
+        btn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+        btn.setAttribute('aria-label', enabled ? '关闭界面音效' : '开启界面音效');
+        const text = $('.sound-text', btn);
+        if (text) text.textContent = enabled ? 'SOUND ON' : 'SOUND OFF';
+      }
+      window.dispatchEvent(new CustomEvent('wy:sound', { detail: { enabled } }));
+    }
+
+    let surfGain = null;
+    let surfFilter = null;
+    function ensureSurf() {
+      if (!ctx || surfGain) return;
+      const len = Math.floor(ctx.sampleRate * 3);
+      const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+      const data = buf.getChannelData(0);
+      let last = 0;
+      for (let i = 0; i < len; i += 1) {
+        const w = Math.random() * 2 - 1;
+        last = (last + 0.02 * w) / 1.02;
+        data[i] = last * 3.2;
+      }
+      const src = ctx.createBufferSource();
+      src.buffer = buf;
+      src.loop = true;
+      surfFilter = ctx.createBiquadFilter();
+      surfFilter.type = 'lowpass';
+      surfFilter.frequency.value = 320;
+      surfFilter.Q.value = 0.5;
+      surfGain = ctx.createGain();
+      surfGain.gain.value = 0;
+      src.connect(surfFilter);
+      surfFilter.connect(surfGain);
+      surfGain.connect(master);
+      src.start();
     }
 
     function unlockSilent() {
@@ -218,9 +248,95 @@
         if (!ready()) return;
         tone({ f: 300, to: 620, dur: 0.55, type: 'sine', gain: 0.03 });
         tone({ f: 620, to: 1240, dur: 0.4, type: 'sine', gain: 0.018, delay: 0.16 });
+      },
+      ping() {
+        if (!ready()) return;
+        const t0 = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(1240, t0);
+        osc.frequency.exponentialRampToValueAtTime(1180, t0 + 0.8);
+        const gain = ctx.createGain();
+        gain.gain.setValueAtTime(0.0001, t0);
+        gain.gain.exponentialRampToValueAtTime(0.09, t0 + 0.012);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t0 + 1.05);
+        const delay = ctx.createDelay(1);
+        delay.delayTime.value = 0.29;
+        const fb = ctx.createGain();
+        fb.gain.value = 0.36;
+        const wet = ctx.createGain();
+        wet.gain.value = 0.42;
+        osc.connect(gain);
+        gain.connect(master);
+        gain.connect(delay);
+        delay.connect(fb);
+        fb.connect(delay);
+        delay.connect(wet);
+        wet.connect(master);
+        osc.start(t0);
+        osc.stop(t0 + 1.1);
+        window.setTimeout(() => {
+          try { osc.disconnect(); gain.disconnect(); delay.disconnect(); fb.disconnect(); wet.disconnect(); } catch (e) { /* 已释放 */ }
+        }, 2600);
+      },
+      collect(combo) {
+        if (!ready()) return;
+        const scale = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51];
+        const f = scale[Math.max(0, Math.min(scale.length - 1, (combo || 1) - 1))];
+        tone({ f, dur: 0.46, type: 'triangle', gain: 0.075, attack: 0.006 });
+        tone({ f: f * 2, dur: 0.34, gain: 0.028, delay: 0.02 });
+        tone({ f: f * 1.5, dur: 0.4, gain: 0.02, delay: 0.07 });
+      },
+      pearl() {
+        if (!ready()) return;
+        tone({ f: 1318, to: 1760, dur: 0.16, type: 'sine', gain: 0.03 });
+      },
+      hit() {
+        if (!ready()) return;
+        tone({ f: 140, to: 42, dur: 0.3, type: 'sawtooth', gain: 0.08 });
+        noise({ dur: 0.24, gain: 0.09, freq: 260, q: 0.7 });
+      },
+      launch() {
+        if (!ready()) return;
+        tone({ f: 320, to: 86, dur: 0.75, type: 'sine', gain: 0.08 });
+        noise({ dur: 0.6, gain: 0.04, freq: 520, q: 0.8 });
+      },
+      sonarReady() {
+        if (!ready()) return;
+        tone({ f: 1760, dur: 0.06, gain: 0.022 });
+      },
+      warn() {
+        if (!ready()) return;
+        tone({ f: 920, to: 880, dur: 0.07, type: 'square', gain: 0.018 });
+      },
+      win() {
+        if (!ready()) return;
+        [523.25, 659.25, 783.99, 1046.5, 1318.51].forEach((f, i) => {
+          tone({ f, dur: 0.75, type: 'triangle', gain: 0.06, delay: i * 0.11 });
+          tone({ f: f * 0.5, dur: 0.9, gain: 0.03, delay: i * 0.11 });
+        });
+      },
+      lose() {
+        if (!ready()) return;
+        [440, 392, 329.63, 261.63].forEach((f, i) => {
+          tone({ f, dur: 0.5, type: 'triangle', gain: 0.05, delay: i * 0.16 });
+        });
+      },
+      tideSet(level) {
+        if (!ctx || !master) return;
+        if (!enabled) {
+          if (surfGain) surfGain.gain.setTargetAtTime(0, ctx.currentTime, 0.2);
+          return;
+        }
+        ensureSurf();
+        const lv = Math.max(0, Math.min(1, level));
+        surfGain.gain.setTargetAtTime(0.012 + lv * 0.11, ctx.currentTime, 0.35);
+        surfFilter.frequency.setTargetAtTime(200 + lv * 480, ctx.currentTime, 0.35);
       }
     };
   })();
+
+  window.WYSound = Sound;
 
   /* 音效开关按钮 */
   const soundBtn = $('#soundToggle');
